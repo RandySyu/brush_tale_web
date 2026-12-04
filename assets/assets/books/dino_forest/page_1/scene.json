@@ -1,9 +1,10 @@
 {
   "pageIndex": 1,
   "title": "走進陽光森林",
-  "durationMs": 7200,
+  "durationMs": 8000,
   "narrationText": "小恐龍踏著輕快的腳步走進森林，噗通一聲跳過了路邊的小石頭！",
-  "narrationAudio": "assets/books/dino_forest/page_1/narration.wav",
+  "narrationAudio": "assets/books/dino_forest/page_1/narration.mp3",
+  "blankPreviewAsset": "assets/books/dino_forest/page_1/blank_preview.png",
   "transition": "slide",
   "layers": [
     {

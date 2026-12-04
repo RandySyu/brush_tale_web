@@ -1,9 +1,10 @@
 {
   "pageIndex": 0,
   "title": "早安！小恐龍",
-  "durationMs": 6500,
+  "durationMs": 9500,
   "narrationText": "早安！小恐龍伸了個大懶腰，睜開眼睛，準備出發去陽光森林探險囉！",
-  "narrationAudio": "assets/books/dino_forest/page_0/narration.wav",
+  "narrationAudio": "assets/books/dino_forest/page_0/narration.mp3",
+  "blankPreviewAsset": "assets/books/dino_forest/page_0/blank_preview.png",
   "transition": "fade",
   "layers": [
     {
@@ -40,7 +41,7 @@
           "easing": "easeInOut"
         },
         {
-          "timeMs": 1200,
+          "timeMs": 1400,
           "x": 0,
           "y": 8,
           "scaleX": 1.04,
@@ -48,15 +49,15 @@
           "easing": "easeInOut"
         },
         {
-          "timeMs": 2000,
+          "timeMs": 2300,
           "x": 0,
-          "y": -48,
+          "y": -50,
           "scaleX": 0.96,
           "scaleY": 1.06,
           "easing": "easeOut"
         },
         {
-          "timeMs": 2700,
+          "timeMs": 3100,
           "x": 0,
           "y": 0,
           "scaleX": 1.03,
@@ -64,7 +65,7 @@
           "easing": "easeIn"
         },
         {
-          "timeMs": 3200,
+          "timeMs": 3800,
           "x": 0,
           "y": 0,
           "scaleX": 1.0,
@@ -72,23 +73,39 @@
           "easing": "easeInOut"
         },
         {
-          "timeMs": 4600,
-          "x": 22,
-          "y": -34,
+          "timeMs": 5500,
+          "x": 24,
+          "y": -38,
           "scaleX": 0.98,
           "scaleY": 1.04,
           "easing": "easeOut"
         },
         {
-          "timeMs": 5400,
-          "x": 22,
+          "timeMs": 6400,
+          "x": 24,
           "y": 0,
           "scaleX": 1.0,
           "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 6500,
+          "timeMs": 7900,
+          "x": 10,
+          "y": -28,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 8700,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9500,
           "x": 0,
           "y": 0,
           "scaleX": 1.0,
@@ -114,37 +131,42 @@
           "easing": "easeInOut"
         },
         {
-          "timeMs": 700,
+          "timeMs": 900,
           "rotationDeg": 12,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 1400,
+          "timeMs": 1800,
           "rotationDeg": -10,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 2100,
+          "timeMs": 2800,
           "rotationDeg": 14,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 3000,
+          "timeMs": 4000,
           "rotationDeg": -8,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 4000,
+          "timeMs": 5400,
           "rotationDeg": 12,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 5000,
+          "timeMs": 6800,
           "rotationDeg": -10,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 6500,
+          "timeMs": 8200,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9500,
           "rotationDeg": 0
         }
       ]
@@ -171,43 +193,49 @@
           "easing": "easeInOut"
         },
         {
-          "timeMs": 900,
+          "timeMs": 1000,
           "rotationDeg": 5,
           "state": "blink",
           "easing": "linear"
         },
         {
-          "timeMs": 1150,
+          "timeMs": 1250,
           "rotationDeg": 5,
           "state": "default",
           "easing": "easeInOut"
         },
         {
-          "timeMs": 2400,
+          "timeMs": 2600,
           "rotationDeg": -7,
           "state": "default",
           "easing": "easeInOut"
         },
         {
-          "timeMs": 3600,
+          "timeMs": 4200,
           "rotationDeg": 6,
           "state": "blink",
           "easing": "linear"
         },
         {
-          "timeMs": 3850,
+          "timeMs": 4450,
           "rotationDeg": 6,
           "state": "default",
           "easing": "easeInOut"
         },
         {
-          "timeMs": 5200,
+          "timeMs": 6600,
+          "rotationDeg": -5,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 6850,
           "rotationDeg": -5,
           "state": "default",
           "easing": "easeInOut"
         },
         {
-          "timeMs": 6500,
+          "timeMs": 9500,
           "rotationDeg": 0,
           "state": "default"
         }
@@ -218,15 +246,15 @@
     {
       "timeMs": 400,
       "audioAsset": "assets/books/dino_forest/audio/sfx_birds.wav",
+      "volume": 0.65
+    },
+    {
+      "timeMs": 2100,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
       "volume": 0.75
     },
     {
-      "timeMs": 1800,
-      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
-      "volume": 0.85
-    },
-    {
-      "timeMs": 4500,
+      "timeMs": 5400,
       "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
       "volume": 0.7
     }
