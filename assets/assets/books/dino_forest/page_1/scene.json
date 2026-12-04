@@ -14,9 +14,10 @@
       "zIndex": 0,
       "lineartAsset": "assets/books/dino_forest/page_1/background_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_1/background_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_1/background_shading.png",
       "pivot": [
-        640,
-        360
+        640.0,
+        360.0
       ],
       "keyframes": []
     },
@@ -27,79 +28,98 @@
       "zIndex": 10,
       "lineartAsset": "assets/books/dino_forest/page_1/dino_body_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_1/dino_body_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_1/dino_body_shading.png",
       "pivot": [
-        320,
-        520
+        336.5,
+        634.4
       ],
       "keyframes": [
         {
           "timeMs": 0,
           "x": 0,
           "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
           "easing": "linear"
         },
         {
-          "timeMs": 700,
+          "timeMs": 650,
           "x": 70,
-          "y": -12,
+          "y": -16,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 1400,
+          "timeMs": 1300,
           "x": 140,
           "y": 0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 2100,
-          "x": 200,
-          "y": -10,
+          "timeMs": 1950,
+          "x": 205,
+          "y": -14,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 2600,
-          "x": 235,
-          "y": 6,
-          "scaleY": 0.94,
+          "timeMs": 2550,
+          "x": 240,
+          "y": 8,
+          "scaleX": 1.05,
+          "scaleY": 0.93,
           "easing": "easeInOut"
         },
         {
           "timeMs": 3350,
           "x": 355,
-          "y": -135,
+          "y": -145,
+          "scaleX": 0.96,
           "scaleY": 1.06,
           "easing": "easeOut"
         },
         {
-          "timeMs": 4100,
+          "timeMs": 4150,
           "x": 465,
-          "y": 0,
+          "y": 4,
+          "scaleX": 1.04,
           "scaleY": 0.95,
           "easing": "easeIn"
         },
         {
-          "timeMs": 4450,
+          "timeMs": 4500,
           "x": 485,
           "y": 0,
+          "scaleX": 1.0,
           "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 5500,
-          "x": 575,
-          "y": -12,
+          "timeMs": 5400,
+          "x": 555,
+          "y": -14,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
           "easing": "easeInOut"
         },
         {
           "timeMs": 6400,
-          "x": 640,
+          "x": 615,
           "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 7200,
-          "x": 640,
-          "y": 0
+          "timeMs": 8000,
+          "x": 615,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0
         }
       ]
     },
@@ -107,12 +127,13 @@
       "id": "dino_tail",
       "name": "小恐龍尾巴",
       "parentId": "dino_body",
-      "zIndex": 7,
+      "zIndex": 8,
       "lineartAsset": "assets/books/dino_forest/page_1/dino_tail_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_1/dino_tail_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_1/dino_tail_shading.png",
       "pivot": [
-        262,
-        502
+        272.3,
+        548.7
       ],
       "keyframes": [
         {
@@ -122,157 +143,36 @@
         },
         {
           "timeMs": 900,
-          "rotationDeg": 10,
+          "rotationDeg": 9,
           "easing": "easeInOut"
         },
         {
           "timeMs": 1800,
-          "rotationDeg": -8,
+          "rotationDeg": -7,
           "easing": "easeInOut"
         },
         {
           "timeMs": 3350,
-          "rotationDeg": -16,
+          "rotationDeg": -14,
           "easing": "easeInOut"
         },
         {
           "timeMs": 4400,
-          "rotationDeg": 12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 5800,
-          "rotationDeg": -8,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 7200,
-          "rotationDeg": 4
-        }
-      ]
-    },
-    {
-      "id": "dino_leg_back",
-      "name": "小恐龍後腳",
-      "parentId": "dino_body",
-      "zIndex": 8,
-      "lineartAsset": "assets/books/dino_forest/page_1/dino_leg_back_lineart.png",
-      "regionMapAsset": "assets/books/dino_forest/page_1/dino_leg_back_region_map.png",
-      "pivot": [
-        290,
-        535
-      ],
-      "keyframes": [
-        {
-          "timeMs": 0,
-          "rotationDeg": -18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 600,
-          "rotationDeg": 20,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 1200,
-          "rotationDeg": -18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 1800,
-          "rotationDeg": 20,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 2500,
-          "rotationDeg": -12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 3350,
-          "rotationDeg": 24,
-          "easing": "easeOut"
-        },
-        {
-          "timeMs": 4200,
-          "rotationDeg": 0,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 5000,
-          "rotationDeg": -18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 5800,
-          "rotationDeg": 18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 6600,
-          "rotationDeg": 0
-        }
-      ]
-    },
-    {
-      "id": "dino_leg_front",
-      "name": "小恐龍前腳",
-      "parentId": "dino_body",
-      "zIndex": 11,
-      "lineartAsset": "assets/books/dino_forest/page_1/dino_leg_front_lineart.png",
-      "regionMapAsset": "assets/books/dino_forest/page_1/dino_leg_front_region_map.png",
-      "pivot": [
-        356,
-        535
-      ],
-      "keyframes": [
-        {
-          "timeMs": 0,
-          "rotationDeg": 18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 600,
-          "rotationDeg": -20,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 1200,
-          "rotationDeg": 18,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 1800,
-          "rotationDeg": -20,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 2500,
           "rotationDeg": 10,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 3350,
-          "rotationDeg": -26,
-          "easing": "easeOut"
-        },
-        {
-          "timeMs": 4200,
-          "rotationDeg": 0,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 5000,
-          "rotationDeg": 18,
-          "easing": "easeInOut"
-        },
-        {
           "timeMs": 5800,
-          "rotationDeg": -18,
+          "rotationDeg": -7,
           "easing": "easeInOut"
         },
         {
-          "timeMs": 6600,
+          "timeMs": 7200,
+          "rotationDeg": 6,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8000,
           "rotationDeg": 0
         }
       ]
@@ -284,48 +184,80 @@
       "zIndex": 12,
       "lineartAsset": "assets/books/dino_forest/page_1/dino_head_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_1/dino_head_region_map.png",
-      "stateLineartAssets": {
-        "blink": "assets/books/dino_forest/page_1/dino_head_blink_lineart.png"
-      },
+      "shadingAsset": "assets/books/dino_forest/page_1/dino_head_shading.png",
       "pivot": [
-        342,
-        412
+        383.6,
+        411.7
       ],
       "keyframes": [
         {
           "timeMs": 0,
           "rotationDeg": 0,
-          "state": "default"
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 1500,
-          "rotationDeg": 6,
-          "state": "blink"
+          "rotationDeg": 5,
+          "state": "blink",
+          "easing": "linear"
         },
         {
-          "timeMs": 1750,
-          "rotationDeg": 6,
-          "state": "default"
+          "timeMs": 1760,
+          "rotationDeg": 5,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 3350,
-          "rotationDeg": -8,
-          "state": "default"
+          "rotationDeg": -7,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 4600,
           "rotationDeg": 4,
-          "state": "blink"
+          "state": "blink",
+          "easing": "linear"
         },
         {
-          "timeMs": 4850,
+          "timeMs": 4860,
           "rotationDeg": 4,
-          "state": "default"
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 7200,
           "rotationDeg": 0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8000,
+          "rotationDeg": 0,
           "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "assets/books/dino_forest/page_1/dino_head_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [
+    {
+      "id": "dino_skin",
+      "targets": [
+        {
+          "layerId": "dino_body",
+          "regionId": 1
+        },
+        {
+          "layerId": "dino_tail",
+          "regionId": 1
+        },
+        {
+          "layerId": "dino_head",
+          "regionId": 1
         }
       ]
     }

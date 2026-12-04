@@ -14,9 +14,10 @@
       "zIndex": 0,
       "lineartAsset": "assets/books/dino_forest/page_2/background_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/background_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/background_shading.png",
       "pivot": [
-        640,
-        360
+        640.0,
+        360.0
       ],
       "keyframes": []
     },
@@ -27,83 +28,97 @@
       "zIndex": 10,
       "lineartAsset": "assets/books/dino_forest/page_2/dino_body_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/dino_body_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/dino_body_shading.png",
       "pivot": [
-        470,
-        560
+        488.4,
+        629.0
       ],
       "keyframes": [
         {
           "timeMs": 0,
           "x": 0,
           "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
           "timeMs": 1800,
-          "x": 20,
+          "x": 18,
           "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
           "timeMs": 2400,
-          "x": 45,
-          "y": -68,
+          "x": 40,
+          "y": -64,
+          "scaleX": 0.97,
           "scaleY": 1.05,
           "easing": "easeOut"
         },
         {
           "timeMs": 3100,
-          "x": 65,
+          "x": 58,
           "y": 0,
+          "scaleX": 1.03,
           "scaleY": 0.95,
           "easing": "easeIn"
         },
         {
           "timeMs": 3900,
-          "x": 65,
+          "x": 58,
           "y": 0,
+          "scaleX": 1.0,
           "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
           "timeMs": 4800,
-          "x": 90,
-          "y": -75,
+          "x": 82,
+          "y": -72,
+          "scaleX": 0.96,
           "scaleY": 1.06,
           "easing": "easeOut"
         },
         {
           "timeMs": 5600,
-          "x": 100,
+          "x": 92,
           "y": 0,
+          "scaleX": 1.03,
           "scaleY": 0.95,
           "easing": "easeIn"
         },
         {
           "timeMs": 6800,
-          "x": 100,
+          "x": 92,
           "y": 0,
+          "scaleX": 1.0,
           "scaleY": 1.0,
           "easing": "easeInOut"
         },
         {
           "timeMs": 7600,
-          "x": 110,
-          "y": -56,
-          "scaleY": 1.05,
+          "x": 100,
+          "y": -54,
+          "scaleX": 0.98,
+          "scaleY": 1.04,
           "easing": "easeOut"
         },
         {
           "timeMs": 8300,
-          "x": 110,
+          "x": 100,
           "y": 0,
+          "scaleX": 1.02,
           "scaleY": 0.96,
           "easing": "easeIn"
         },
         {
           "timeMs": 10000,
-          "x": 110,
+          "x": 100,
           "y": 0,
+          "scaleX": 1.0,
           "scaleY": 1.0
         }
       ]
@@ -115,9 +130,10 @@
       "zIndex": 8,
       "lineartAsset": "assets/books/dino_forest/page_2/dino_tail_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/dino_tail_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/dino_tail_shading.png",
       "pivot": [
-        408,
-        505
+        419.5,
+        537.2
       ],
       "keyframes": [
         {
@@ -127,42 +143,42 @@
         },
         {
           "timeMs": 1000,
-          "rotationDeg": 14,
+          "rotationDeg": 12,
           "easing": "easeInOut"
         },
         {
           "timeMs": 2000,
-          "rotationDeg": -12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 3200,
-          "rotationDeg": 16,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 4500,
-          "rotationDeg": -12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 6000,
-          "rotationDeg": 16,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 7500,
           "rotationDeg": -10,
           "easing": "easeInOut"
         },
         {
+          "timeMs": 3200,
+          "rotationDeg": 13,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6000,
+          "rotationDeg": 13,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "rotationDeg": -9,
+          "easing": "easeInOut"
+        },
+        {
           "timeMs": 8800,
-          "rotationDeg": 14,
+          "rotationDeg": 11,
           "easing": "easeInOut"
         },
         {
           "timeMs": 10000,
-          "rotationDeg": 4
+          "rotationDeg": 0
         }
       ]
     },
@@ -173,127 +189,75 @@
       "zIndex": 12,
       "lineartAsset": "assets/books/dino_forest/page_2/dino_head_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/dino_head_region_map.png",
-      "stateLineartAssets": {
-        "blink": "assets/books/dino_forest/page_2/dino_head_blink_lineart.png"
-      },
+      "shadingAsset": "assets/books/dino_forest/page_2/dino_head_shading.png",
       "pivot": [
-        495,
-        405
+        538.9,
+        385.8
       ],
       "keyframes": [
         {
           "timeMs": 0,
           "rotationDeg": 0,
-          "state": "default"
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 1600,
-          "rotationDeg": -10,
-          "state": "default"
+          "rotationDeg": -7,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 2400,
-          "rotationDeg": -12,
-          "state": "blink"
+          "rotationDeg": -8,
+          "state": "blink",
+          "easing": "linear"
         },
         {
-          "timeMs": 2650,
-          "rotationDeg": -12,
-          "state": "default"
+          "timeMs": 2660,
+          "rotationDeg": -8,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 4800,
-          "rotationDeg": -8,
-          "state": "default"
+          "rotationDeg": -6,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 6200,
-          "rotationDeg": 4,
-          "state": "blink"
+          "rotationDeg": 3,
+          "state": "blink",
+          "easing": "linear"
         },
         {
-          "timeMs": 6450,
-          "rotationDeg": 4,
-          "state": "default"
+          "timeMs": 6460,
+          "rotationDeg": 3,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 8400,
-          "rotationDeg": -6,
-          "state": "blink"
+          "rotationDeg": -5,
+          "state": "blink",
+          "easing": "linear"
         },
         {
-          "timeMs": 8650,
-          "rotationDeg": -6,
-          "state": "default"
+          "timeMs": 8660,
+          "rotationDeg": -5,
+          "state": "default",
+          "easing": "easeInOut"
         },
         {
           "timeMs": 10000,
-          "rotationDeg": -4,
+          "rotationDeg": -2,
           "state": "default"
         }
-      ]
-    },
-    {
-      "id": "butterfly_body",
-      "name": "蝴蝶身體",
-      "parentId": null,
-      "zIndex": 20,
-      "lineartAsset": "assets/books/dino_forest/page_2/butterfly_body_lineart.png",
-      "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_body_region_map.png",
-      "pivot": [
-        885,
-        300
       ],
-      "keyframes": [
-        {
-          "timeMs": 0,
-          "x": 160,
-          "y": -90,
-          "rotationDeg": -12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 1800,
-          "x": 20,
-          "y": 10,
-          "rotationDeg": 8,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 3400,
-          "x": -115,
-          "y": -35,
-          "rotationDeg": -10,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 5200,
-          "x": -155,
-          "y": 25,
-          "rotationDeg": 12,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 7000,
-          "x": -95,
-          "y": -45,
-          "rotationDeg": -8,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 8600,
-          "x": -135,
-          "y": 10,
-          "rotationDeg": 10,
-          "easing": "easeInOut"
-        },
-        {
-          "timeMs": 10000,
-          "x": -110,
-          "y": -15,
-          "rotationDeg": 4
-        }
-      ]
+      "stateLineartAssets": {
+        "blink": "assets/books/dino_forest/page_2/dino_head_blink_lineart.png"
+      }
     },
     {
       "id": "butterfly_wing_l",
@@ -302,9 +266,10 @@
       "zIndex": 18,
       "lineartAsset": "assets/books/dino_forest/page_2/butterfly_wing_l_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_wing_l_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/butterfly_wing_l_shading.png",
       "pivot": [
-        880,
-        300
+        806.3,
+        281.9
       ],
       "keyframes": [
         {
@@ -314,7 +279,7 @@
         },
         {
           "timeMs": 250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -324,7 +289,7 @@
         },
         {
           "timeMs": 750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -334,7 +299,7 @@
         },
         {
           "timeMs": 1250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -344,7 +309,7 @@
         },
         {
           "timeMs": 1750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -354,7 +319,7 @@
         },
         {
           "timeMs": 2250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -364,7 +329,7 @@
         },
         {
           "timeMs": 2750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -374,7 +339,7 @@
         },
         {
           "timeMs": 3250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -384,7 +349,7 @@
         },
         {
           "timeMs": 3750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -394,7 +359,7 @@
         },
         {
           "timeMs": 4250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -404,7 +369,7 @@
         },
         {
           "timeMs": 4750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -414,7 +379,7 @@
         },
         {
           "timeMs": 5250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -424,7 +389,7 @@
         },
         {
           "timeMs": 5750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -434,7 +399,7 @@
         },
         {
           "timeMs": 6250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -444,7 +409,7 @@
         },
         {
           "timeMs": 6750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -454,7 +419,7 @@
         },
         {
           "timeMs": 7250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -464,7 +429,7 @@
         },
         {
           "timeMs": 7750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -474,7 +439,7 @@
         },
         {
           "timeMs": 8250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -484,7 +449,7 @@
         },
         {
           "timeMs": 8750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -494,7 +459,7 @@
         },
         {
           "timeMs": 9250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -504,7 +469,7 @@
         },
         {
           "timeMs": 9750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -521,9 +486,10 @@
       "zIndex": 19,
       "lineartAsset": "assets/books/dino_forest/page_2/butterfly_wing_r_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_wing_r_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/butterfly_wing_r_shading.png",
       "pivot": [
-        890,
-        300
+        823.1,
+        281.9
       ],
       "keyframes": [
         {
@@ -533,7 +499,7 @@
         },
         {
           "timeMs": 250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -543,7 +509,7 @@
         },
         {
           "timeMs": 750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -553,7 +519,7 @@
         },
         {
           "timeMs": 1250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -563,7 +529,7 @@
         },
         {
           "timeMs": 1750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -573,7 +539,7 @@
         },
         {
           "timeMs": 2250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -583,7 +549,7 @@
         },
         {
           "timeMs": 2750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -593,7 +559,7 @@
         },
         {
           "timeMs": 3250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -603,7 +569,7 @@
         },
         {
           "timeMs": 3750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -613,7 +579,7 @@
         },
         {
           "timeMs": 4250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -623,7 +589,7 @@
         },
         {
           "timeMs": 4750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -633,7 +599,7 @@
         },
         {
           "timeMs": 5250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -643,7 +609,7 @@
         },
         {
           "timeMs": 5750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -653,7 +619,7 @@
         },
         {
           "timeMs": 6250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -663,7 +629,7 @@
         },
         {
           "timeMs": 6750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -673,7 +639,7 @@
         },
         {
           "timeMs": 7250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -683,7 +649,7 @@
         },
         {
           "timeMs": 7750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -693,7 +659,7 @@
         },
         {
           "timeMs": 8250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -703,7 +669,7 @@
         },
         {
           "timeMs": 8750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -713,7 +679,7 @@
         },
         {
           "timeMs": 9250,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
@@ -723,13 +689,95 @@
         },
         {
           "timeMs": 9750,
-          "scaleX": 0.55,
+          "scaleX": 0.58,
           "easing": "easeInOut"
         },
         {
           "timeMs": 10000,
           "scaleX": 1.0,
           "easing": "easeInOut"
+        }
+      ]
+    },
+    {
+      "id": "butterfly_body",
+      "name": "蝴蝶身體",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "assets/books/dino_forest/page_2/butterfly_body_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_body_region_map.png",
+      "shadingAsset": "assets/books/dino_forest/page_2/butterfly_body_shading.png",
+      "pivot": [
+        814.7,
+        281.9
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 150,
+          "y": -85,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 20,
+          "y": 10,
+          "rotationDeg": 8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3400,
+          "x": -115,
+          "y": -32,
+          "rotationDeg": -9,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5200,
+          "x": -155,
+          "y": 24,
+          "rotationDeg": 10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7000,
+          "x": -95,
+          "y": -42,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8600,
+          "x": -130,
+          "y": 10,
+          "rotationDeg": 8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10000,
+          "x": -108,
+          "y": -14,
+          "rotationDeg": 4
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [
+    {
+      "id": "dino_skin",
+      "targets": [
+        {
+          "layerId": "dino_body",
+          "regionId": 1
+        },
+        {
+          "layerId": "dino_tail",
+          "regionId": 1
+        },
+        {
+          "layerId": "dino_head",
+          "regionId": 1
         }
       ]
     }
