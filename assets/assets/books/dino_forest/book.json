@@ -1,0 +1,26 @@
+{
+  "id": "dino_forest",
+  "title": "小恐龍的森林冒險",
+  "subtitle": "替小恐龍上色，陪牠一起探索陽光森林、遇見蝴蝶朋友！",
+  "coverAsset": "assets/books/dino_forest/cover.png",
+  "bgmAsset": "assets/books/dino_forest/audio/bgm_forest.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "早安！小恐龍",
+      "sceneManifest": "assets/books/dino_forest/page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "走進陽光森林",
+      "sceneManifest": "assets/books/dino_forest/page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "遇見蝴蝶朋友",
+      "sceneManifest": "assets/books/dino_forest/page_2/scene.json"
+    }
+  ]
+}

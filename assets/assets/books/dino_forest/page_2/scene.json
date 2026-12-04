@@ -1,0 +1,622 @@
+{
+  "pageIndex": 2,
+  "title": "遇見蝴蝶朋友",
+  "durationMs": 7500,
+  "narrationText": "哇！一隻漂亮的蝴蝶飛過來打招呼，小恐龍開心地跳了起來，交到了新朋友！",
+  "narrationAudio": "assets/books/dino_forest/page_2/narration.wav",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "花田草地背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "assets/books/dino_forest/page_2/background_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/background_region_map.png",
+      "pivot": [
+        640,
+        360
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "dino_body",
+      "name": "小恐龍身體",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "assets/books/dino_forest/page_2/dino_body_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/dino_body_region_map.png",
+      "pivot": [
+        470,
+        560
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 20,
+          "y": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2400,
+          "x": 45,
+          "y": -68,
+          "scaleY": 1.05,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 3000,
+          "x": 65,
+          "y": 0,
+          "scaleY": 0.95,
+          "easing": "easeIn"
+        },
+        {
+          "timeMs": 3600,
+          "x": 65,
+          "y": 0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "x": 90,
+          "y": -75,
+          "scaleY": 1.06,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 5200,
+          "x": 100,
+          "y": 0,
+          "scaleY": 0.95,
+          "easing": "easeIn"
+        },
+        {
+          "timeMs": 5700,
+          "x": 100,
+          "y": 0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "x": 100,
+          "y": 0,
+          "scaleY": 1.0
+        }
+      ]
+    },
+    {
+      "id": "dino_tail",
+      "name": "小恐龍尾巴",
+      "parentId": "dino_body",
+      "zIndex": 8,
+      "lineartAsset": "assets/books/dino_forest/page_2/dino_tail_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/dino_tail_region_map.png",
+      "pivot": [
+        408,
+        505
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 800,
+          "rotationDeg": 14,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1600,
+          "rotationDeg": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2400,
+          "rotationDeg": 16,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3400,
+          "rotationDeg": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "rotationDeg": 16,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5600,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "rotationDeg": 8
+        }
+      ]
+    },
+    {
+      "id": "dino_head",
+      "name": "小恐龍頭",
+      "parentId": "dino_body",
+      "zIndex": 12,
+      "lineartAsset": "assets/books/dino_forest/page_2/dino_head_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/dino_head_region_map.png",
+      "stateLineartAssets": {
+        "blink": "assets/books/dino_forest/page_2/dino_head_blink_lineart.png"
+      },
+      "pivot": [
+        495,
+        405
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "state": "default"
+        },
+        {
+          "timeMs": 1400,
+          "rotationDeg": -10,
+          "state": "default"
+        },
+        {
+          "timeMs": 2100,
+          "rotationDeg": -12,
+          "state": "blink"
+        },
+        {
+          "timeMs": 2350,
+          "rotationDeg": -12,
+          "state": "default"
+        },
+        {
+          "timeMs": 4200,
+          "rotationDeg": -8,
+          "state": "default"
+        },
+        {
+          "timeMs": 5400,
+          "rotationDeg": 4,
+          "state": "blink"
+        },
+        {
+          "timeMs": 5650,
+          "rotationDeg": 4,
+          "state": "default"
+        },
+        {
+          "timeMs": 7500,
+          "rotationDeg": -4,
+          "state": "default"
+        }
+      ]
+    },
+    {
+      "id": "butterfly_body",
+      "name": "蝴蝶身體",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "assets/books/dino_forest/page_2/butterfly_body_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_body_region_map.png",
+      "pivot": [
+        885,
+        300
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 160,
+          "y": -90,
+          "rotationDeg": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1500,
+          "x": 20,
+          "y": 10,
+          "rotationDeg": 8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2800,
+          "x": -115,
+          "y": -35,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4200,
+          "x": -155,
+          "y": 25,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5600,
+          "x": -95,
+          "y": -45,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "x": -120,
+          "y": -10,
+          "rotationDeg": 5
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l",
+      "name": "蝴蝶左翅膀",
+      "parentId": "butterfly_body",
+      "zIndex": 18,
+      "lineartAsset": "assets/books/dino_forest/page_2/butterfly_wing_l_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_wing_l_region_map.png",
+      "pivot": [
+        880,
+        300
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_r",
+      "name": "蝴蝶右翅膀",
+      "parentId": "butterfly_body",
+      "zIndex": 19,
+      "lineartAsset": "assets/books/dino_forest/page_2/butterfly_wing_r_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_2/butterfly_wing_r_region_map.png",
+      "pivot": [
+        890,
+        300
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6750,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7000,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7250,
+          "scaleX": 0.55,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7500,
+          "scaleX": 1.0,
+          "easing": "easeInOut"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "timeMs": 400,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_sparkle.wav",
+      "volume": 0.8
+    },
+    {
+      "timeMs": 2300,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
+      "volume": 0.85
+    },
+    {
+      "timeMs": 4400,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
+      "volume": 0.85
+    },
+    {
+      "timeMs": 5800,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_fanfare.wav",
+      "volume": 0.85
+    }
+  ]
+}

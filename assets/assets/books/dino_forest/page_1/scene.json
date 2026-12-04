@@ -1,0 +1,354 @@
+{
+  "pageIndex": 1,
+  "title": "走進陽光森林",
+  "durationMs": 7200,
+  "narrationText": "小恐龍踏著輕快的腳步走進森林，噗通一聲跳過了路邊的小石頭！",
+  "narrationAudio": "assets/books/dino_forest/page_1/narration.wav",
+  "transition": "slide",
+  "layers": [
+    {
+      "id": "background",
+      "name": "陽光森林小路",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "assets/books/dino_forest/page_1/background_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/background_region_map.png",
+      "pivot": [
+        640,
+        360
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "dino_body",
+      "name": "小恐龍身體",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "assets/books/dino_forest/page_1/dino_body_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/dino_body_region_map.png",
+      "pivot": [
+        320,
+        520
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "easing": "linear"
+        },
+        {
+          "timeMs": 700,
+          "x": 70,
+          "y": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1400,
+          "x": 140,
+          "y": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2100,
+          "x": 200,
+          "y": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2600,
+          "x": 235,
+          "y": 6,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3350,
+          "x": 355,
+          "y": -135,
+          "scaleY": 1.06,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 4100,
+          "x": 465,
+          "y": 0,
+          "scaleY": 0.95,
+          "easing": "easeIn"
+        },
+        {
+          "timeMs": 4450,
+          "x": 485,
+          "y": 0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5500,
+          "x": 575,
+          "y": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6400,
+          "x": 640,
+          "y": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7200,
+          "x": 640,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "dino_tail",
+      "name": "小恐龍尾巴",
+      "parentId": "dino_body",
+      "zIndex": 7,
+      "lineartAsset": "assets/books/dino_forest/page_1/dino_tail_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/dino_tail_region_map.png",
+      "pivot": [
+        262,
+        502
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 900,
+          "rotationDeg": 10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3350,
+          "rotationDeg": -16,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4400,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5800,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7200,
+          "rotationDeg": 4
+        }
+      ]
+    },
+    {
+      "id": "dino_leg_back",
+      "name": "小恐龍後腳",
+      "parentId": "dino_body",
+      "zIndex": 8,
+      "lineartAsset": "assets/books/dino_forest/page_1/dino_leg_back_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/dino_leg_back_region_map.png",
+      "pivot": [
+        290,
+        535
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": -18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 600,
+          "rotationDeg": 20,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1200,
+          "rotationDeg": -18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "rotationDeg": 20,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2500,
+          "rotationDeg": -12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3350,
+          "rotationDeg": 24,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 4200,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5000,
+          "rotationDeg": -18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5800,
+          "rotationDeg": 18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6600,
+          "rotationDeg": 0
+        }
+      ]
+    },
+    {
+      "id": "dino_leg_front",
+      "name": "小恐龍前腳",
+      "parentId": "dino_body",
+      "zIndex": 11,
+      "lineartAsset": "assets/books/dino_forest/page_1/dino_leg_front_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/dino_leg_front_region_map.png",
+      "pivot": [
+        356,
+        535
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 600,
+          "rotationDeg": -20,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1200,
+          "rotationDeg": 18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "rotationDeg": -20,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2500,
+          "rotationDeg": 10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3350,
+          "rotationDeg": -26,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 4200,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5000,
+          "rotationDeg": 18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5800,
+          "rotationDeg": -18,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6600,
+          "rotationDeg": 0
+        }
+      ]
+    },
+    {
+      "id": "dino_head",
+      "name": "小恐龍頭",
+      "parentId": "dino_body",
+      "zIndex": 12,
+      "lineartAsset": "assets/books/dino_forest/page_1/dino_head_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_1/dino_head_region_map.png",
+      "stateLineartAssets": {
+        "blink": "assets/books/dino_forest/page_1/dino_head_blink_lineart.png"
+      },
+      "pivot": [
+        342,
+        412
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "state": "default"
+        },
+        {
+          "timeMs": 1500,
+          "rotationDeg": 6,
+          "state": "blink"
+        },
+        {
+          "timeMs": 1750,
+          "rotationDeg": 6,
+          "state": "default"
+        },
+        {
+          "timeMs": 3350,
+          "rotationDeg": -8,
+          "state": "default"
+        },
+        {
+          "timeMs": 4600,
+          "rotationDeg": 4,
+          "state": "blink"
+        },
+        {
+          "timeMs": 4850,
+          "rotationDeg": 4,
+          "state": "default"
+        },
+        {
+          "timeMs": 7200,
+          "rotationDeg": 0,
+          "state": "default"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "timeMs": 500,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_step.wav",
+      "volume": 0.65
+    },
+    {
+      "timeMs": 1300,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_step.wav",
+      "volume": 0.65
+    },
+    {
+      "timeMs": 2700,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
+      "volume": 0.9
+    },
+    {
+      "timeMs": 5100,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_step.wav",
+      "volume": 0.65
+    }
+  ]
+}

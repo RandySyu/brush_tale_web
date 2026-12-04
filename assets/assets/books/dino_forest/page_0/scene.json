@@ -1,0 +1,234 @@
+{
+  "pageIndex": 0,
+  "title": "早安！小恐龍",
+  "durationMs": 6500,
+  "narrationText": "早安！小恐龍伸了個大懶腰，睜開眼睛，準備出發去陽光森林探險囉！",
+  "narrationAudio": "assets/books/dino_forest/page_0/narration.wav",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "森林早晨背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "assets/books/dino_forest/page_0/background_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_0/background_region_map.png",
+      "pivot": [
+        640,
+        360
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "dino_body",
+      "name": "小恐龍身體",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "assets/books/dino_forest/page_0/dino_body_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_0/dino_body_region_map.png",
+      "pivot": [
+        640,
+        560
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1200,
+          "x": 0,
+          "y": 8,
+          "scaleX": 1.04,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "x": 0,
+          "y": -48,
+          "scaleX": 0.96,
+          "scaleY": 1.06,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 2700,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1.03,
+          "scaleY": 0.96,
+          "easing": "easeIn"
+        },
+        {
+          "timeMs": 3200,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4600,
+          "x": 22,
+          "y": -34,
+          "scaleX": 0.98,
+          "scaleY": 1.04,
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 5400,
+          "x": 22,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6500,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1.0,
+          "scaleY": 1.0
+        }
+      ]
+    },
+    {
+      "id": "dino_tail",
+      "name": "小恐龍尾巴",
+      "parentId": "dino_body",
+      "zIndex": 8,
+      "lineartAsset": "assets/books/dino_forest/page_0/dino_tail_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_0/dino_tail_region_map.png",
+      "pivot": [
+        575,
+        505
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 700,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1400,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2100,
+          "rotationDeg": 14,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3000,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4000,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5000,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6500,
+          "rotationDeg": 0
+        }
+      ]
+    },
+    {
+      "id": "dino_head",
+      "name": "小恐龍頭",
+      "parentId": "dino_body",
+      "zIndex": 12,
+      "lineartAsset": "assets/books/dino_forest/page_0/dino_head_lineart.png",
+      "regionMapAsset": "assets/books/dino_forest/page_0/dino_head_region_map.png",
+      "stateLineartAssets": {
+        "blink": "assets/books/dino_forest/page_0/dino_head_blink_lineart.png"
+      },
+      "pivot": [
+        665,
+        405
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": -4,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 900,
+          "rotationDeg": 5,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 1150,
+          "rotationDeg": 5,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2400,
+          "rotationDeg": -7,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3600,
+          "rotationDeg": 6,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 3850,
+          "rotationDeg": 6,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5200,
+          "rotationDeg": -5,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6500,
+          "rotationDeg": 0,
+          "state": "default"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "timeMs": 400,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_birds.wav",
+      "volume": 0.75
+    },
+    {
+      "timeMs": 1800,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
+      "volume": 0.85
+    },
+    {
+      "timeMs": 4500,
+      "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
+      "volume": 0.7
+    }
+  ]
+}
