@@ -18,7 +18,8 @@
         640,
         360
       ],
-      "keyframes": []
+      "keyframes": [],
+      "shadingAsset": "assets/books/dino_forest/page_0/background_shading.png"
     },
     {
       "id": "dino_body",
@@ -28,8 +29,8 @@
       "lineartAsset": "assets/books/dino_forest/page_0/dino_body_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_0/dino_body_region_map.png",
       "pivot": [
-        640,
-        560
+        676.5,
+        641.0
       ],
       "keyframes": [
         {
@@ -111,7 +112,8 @@
           "scaleX": 1.0,
           "scaleY": 1.0
         }
-      ]
+      ],
+      "shadingAsset": "assets/books/dino_forest/page_0/dino_body_shading.png"
     },
     {
       "id": "dino_tail",
@@ -121,8 +123,8 @@
       "lineartAsset": "assets/books/dino_forest/page_0/dino_tail_lineart.png",
       "regionMapAsset": "assets/books/dino_forest/page_0/dino_tail_region_map.png",
       "pivot": [
-        575,
-        505
+        587.4,
+        520.4
       ],
       "keyframes": [
         {
@@ -132,44 +134,45 @@
         },
         {
           "timeMs": 900,
-          "rotationDeg": 12,
+          "rotationDeg": 8,
           "easing": "easeInOut"
         },
         {
           "timeMs": 1800,
-          "rotationDeg": -10,
+          "rotationDeg": -6,
           "easing": "easeInOut"
         },
         {
           "timeMs": 2800,
-          "rotationDeg": 14,
+          "rotationDeg": 9,
           "easing": "easeInOut"
         },
         {
           "timeMs": 4000,
-          "rotationDeg": -8,
+          "rotationDeg": -5,
           "easing": "easeInOut"
         },
         {
           "timeMs": 5400,
-          "rotationDeg": 12,
+          "rotationDeg": 8,
           "easing": "easeInOut"
         },
         {
           "timeMs": 6800,
-          "rotationDeg": -10,
+          "rotationDeg": -6,
           "easing": "easeInOut"
         },
         {
           "timeMs": 8200,
-          "rotationDeg": 12,
+          "rotationDeg": 7,
           "easing": "easeInOut"
         },
         {
           "timeMs": 9500,
           "rotationDeg": 0
         }
-      ]
+      ],
+      "shadingAsset": "assets/books/dino_forest/page_0/dino_tail_shading.png"
     },
     {
       "id": "dino_head",
@@ -182,55 +185,55 @@
         "blink": "assets/books/dino_forest/page_0/dino_head_blink_lineart.png"
       },
       "pivot": [
-        665,
-        405
+        710.6,
+        371.6
       ],
       "keyframes": [
         {
           "timeMs": 0,
-          "rotationDeg": -4,
+          "rotationDeg": -2.5,
           "state": "default",
           "easing": "easeInOut"
         },
         {
           "timeMs": 1000,
-          "rotationDeg": 5,
+          "rotationDeg": 3.5,
           "state": "blink",
           "easing": "linear"
         },
         {
-          "timeMs": 1250,
-          "rotationDeg": 5,
+          "timeMs": 1280,
+          "rotationDeg": 3.5,
           "state": "default",
           "easing": "easeInOut"
         },
         {
           "timeMs": 2600,
-          "rotationDeg": -7,
+          "rotationDeg": -4.0,
           "state": "default",
           "easing": "easeInOut"
         },
         {
           "timeMs": 4200,
-          "rotationDeg": 6,
+          "rotationDeg": 3.5,
           "state": "blink",
           "easing": "linear"
         },
         {
-          "timeMs": 4450,
-          "rotationDeg": 6,
+          "timeMs": 4480,
+          "rotationDeg": 3.5,
           "state": "default",
           "easing": "easeInOut"
         },
         {
           "timeMs": 6600,
-          "rotationDeg": -5,
+          "rotationDeg": -3.0,
           "state": "blink",
           "easing": "linear"
         },
         {
-          "timeMs": 6850,
-          "rotationDeg": -5,
+          "timeMs": 6880,
+          "rotationDeg": -3.0,
           "state": "default",
           "easing": "easeInOut"
         },
@@ -239,7 +242,8 @@
           "rotationDeg": 0,
           "state": "default"
         }
-      ]
+      ],
+      "shadingAsset": "assets/books/dino_forest/page_0/dino_head_shading.png"
     }
   ],
   "sfxCues": [
