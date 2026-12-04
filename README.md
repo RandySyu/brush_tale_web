@@ -1,10 +1,10 @@
-# DoodleTale Web — 兒童著色動畫繪本線上試玩版
+# BrushTale 畫筆故事屋 Web — 兒童著色動畫繪本線上試玩版
 
 **Color it. Watch it. Live the story.**  
 **自己上色，讓故事活起來。**
 
-- 線上試玩連結（GitHub Pages）：https://randysyu.github.io/doodle_tale_web/
-- 主專案原始碼：https://github.com/RandySyu/doodle_tale
+- 線上試玩連結（GitHub Pages）：https://randysyu.github.io/brush_tale_web/
+- 主專案原始碼：https://github.com/RandySyu/brush_tale
 
 ## 試玩方式
 
