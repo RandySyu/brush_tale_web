@@ -298,5 +298,301 @@
       "audioAsset": "assets/books/dino_forest/audio/sfx_jump.wav",
       "volume": 0.7
     }
-  ]
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 12
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 13
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      },
+      {
+        "layerId": "background",
+        "regionId": 17
+      }
+    ],
+    "bg_grass": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_tree_canopy": [
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 3
+      },
+      {
+        "layerId": "background",
+        "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 31
+      },
+      {
+        "layerId": "background",
+        "regionId": 34
+      }
+    ],
+    "bg_tree_trunk": [
+      {
+        "layerId": "background",
+        "regionId": 6
+      },
+      {
+        "layerId": "background",
+        "regionId": 10
+      },
+      {
+        "layerId": "background",
+        "regionId": 5
+      }
+    ],
+    "bg_hills": [
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 16
+      },
+      {
+        "layerId": "background",
+        "regionId": 9
+      }
+    ],
+    "bg_bushes": [
+      {
+        "layerId": "background",
+        "regionId": 15
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      },
+      {
+        "layerId": "background",
+        "regionId": 14
+      },
+      {
+        "layerId": "background",
+        "regionId": 25
+      },
+      {
+        "layerId": "background",
+        "regionId": 22
+      },
+      {
+        "layerId": "background",
+        "regionId": 19
+      }
+    ],
+    "bg_mushroom_caps": [
+      {
+        "layerId": "background",
+        "regionId": 20
+      },
+      {
+        "layerId": "background",
+        "regionId": 26
+      },
+      {
+        "layerId": "background",
+        "regionId": 23
+      },
+      {
+        "layerId": "background",
+        "regionId": 21
+      }
+    ],
+    "bg_mushroom_stems": [
+      {
+        "layerId": "background",
+        "regionId": 41
+      },
+      {
+        "layerId": "background",
+        "regionId": 55
+      },
+      {
+        "layerId": "background",
+        "regionId": 52
+      },
+      {
+        "layerId": "background",
+        "regionId": 28
+      }
+    ],
+    "dino_belly": [
+      {
+        "layerId": "dino_body",
+        "regionId": 2
+      }
+    ],
+    "dino_throat": [
+      {
+        "layerId": "dino_body",
+        "regionId": 3
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 8
+      }
+    ],
+    "dino_far_leg": [
+      {
+        "layerId": "dino_body",
+        "regionId": 4
+      }
+    ],
+    "dino_hip_inner": [
+      {
+        "layerId": "dino_body",
+        "regionId": 5
+      }
+    ],
+    "dino_far_arm": [
+      {
+        "layerId": "dino_body",
+        "regionId": 6
+      }
+    ],
+    "dino_spikes": [
+      {
+        "layerId": "dino_body",
+        "regionId": 10
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 8
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 7
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 9
+      },
+      {
+        "layerId": "dino_tail",
+        "regionId": 3
+      },
+      {
+        "layerId": "dino_tail",
+        "regionId": 4
+      },
+      {
+        "layerId": "dino_tail",
+        "regionId": 5
+      },
+      {
+        "layerId": "dino_tail",
+        "regionId": 6
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 6
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 5
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 3
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 4
+      }
+    ],
+    "dino_spots": [
+      {
+        "layerId": "dino_body",
+        "regionId": 11
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 12
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 19
+      }
+    ],
+    "dino_claws": [
+      {
+        "layerId": "dino_body",
+        "regionId": 14
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 13
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 18
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 15
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 16
+      }
+    ],
+    "dino_tail_stripe": [
+      {
+        "layerId": "dino_tail",
+        "regionId": 2
+      }
+    ],
+    "dino_cheek": [
+      {
+        "layerId": "dino_head",
+        "regionId": 2
+      }
+    ],
+    "dino_skin": [
+      {
+        "layerId": "dino_body",
+        "regionId": 1
+      },
+      {
+        "layerId": "dino_body",
+        "regionId": 17
+      },
+      {
+        "layerId": "dino_tail",
+        "regionId": 1
+      },
+      {
+        "layerId": "dino_head",
+        "regionId": 1
+      }
+    ]
+  }
 }
