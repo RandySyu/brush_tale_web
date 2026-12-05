@@ -780,6 +780,121 @@
           "regionId": 1
         }
       ]
+    },
+    {
+      "id": "dino_body_joint_1",
+      "targets": [
+        {
+          "layerId": "dino_body",
+          "regionId": 3
+        },
+        {
+          "layerId": "dino_head",
+          "regionId": 9
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_1",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 17
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 18
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 2
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_2",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 8
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 8
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 1
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_3",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 16
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 17
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 5
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_4",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 12
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 12
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 3
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_5",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 14
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 15
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 4
+        }
+      ]
+    },
+    {
+      "id": "butterfly_wing_l_joint_6",
+      "targets": [
+        {
+          "layerId": "butterfly_wing_l",
+          "regionId": 21
+        },
+        {
+          "layerId": "butterfly_wing_r",
+          "regionId": 22
+        },
+        {
+          "layerId": "butterfly_body",
+          "regionId": 6
+        }
+      ]
     }
   ],
   "sfxCues": [

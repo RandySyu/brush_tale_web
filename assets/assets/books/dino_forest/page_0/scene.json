@@ -255,12 +255,42 @@
           "regionId": 1
         },
         {
+          "layerId": "dino_body",
+          "regionId": 17
+        },
+        {
           "layerId": "dino_tail",
           "regionId": 1
         },
         {
           "layerId": "dino_head",
           "regionId": 1
+        }
+      ]
+    },
+    {
+      "id": "dino_body_joint_1",
+      "targets": [
+        {
+          "layerId": "dino_body",
+          "regionId": 3
+        },
+        {
+          "layerId": "dino_head",
+          "regionId": 8
+        }
+      ]
+    },
+    {
+      "id": "dino_body_joint_2",
+      "targets": [
+        {
+          "layerId": "dino_body",
+          "regionId": 16
+        },
+        {
+          "layerId": "dino_head",
+          "regionId": 7
         }
       ]
     }
