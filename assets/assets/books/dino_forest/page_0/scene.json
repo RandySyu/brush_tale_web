@@ -280,19 +280,6 @@
           "regionId": 8
         }
       ]
-    },
-    {
-      "id": "dino_body_joint_2",
-      "targets": [
-        {
-          "layerId": "dino_body",
-          "regionId": 16
-        },
-        {
-          "layerId": "dino_head",
-          "regionId": 7
-        }
-      ]
     }
   ],
   "sfxCues": [
