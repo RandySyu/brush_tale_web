@@ -6,7 +6,7 @@
     "background_color": "#FFF8EE",
     "theme_color": "#FF8A3D",
     "description": "畫筆故事屋 — 兒童互動式著色動畫繪本（自己上色，讓故事活起來）",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
