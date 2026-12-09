@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "bookId": "ocean_whale",
-  "generatedAt": "2026-12-09T08:04:52.645489+00:00",
+  "generatedAt": "2026-12-09T09:43:35.033155+00:00",
   "fileCount": 52,
-  "totalBytes": 4176709,
+  "totalBytes": 4178879,
   "files": [
     {
       "path": "audio/bgm_ocean.wav",
@@ -187,8 +187,8 @@
     },
     {
       "path": "page_2/blank_preview.png",
-      "bytes": 136022,
-      "sha256": "7d31125959518a5c659aceeee2d5a807f080ea31c4ded02736bca1f2e01791b1"
+      "bytes": 136026,
+      "sha256": "8a3611d9cb388c9753dc37de3cbb4653edf9dfcf584f29a703fb197fc55224d8"
     },
     {
       "path": "page_2/jellyfish_bell_lineart.png",
@@ -207,18 +207,18 @@
     },
     {
       "path": "page_2/jellyfish_tentacles_lineart.png",
-      "bytes": 9989,
-      "sha256": "4c47be45852546a9e0fe00d681459e0f4d56c551b64fb53ac1eb861ba02f2252"
+      "bytes": 11902,
+      "sha256": "4690fc3469d5020a25a4d223c7b960e0f1a2e6794ace146e36500839840b0290"
     },
     {
       "path": "page_2/jellyfish_tentacles_region_map.png",
-      "bytes": 2191,
-      "sha256": "7e31829b809da7781a4d15617d014c42269debedc426d455df7a5251ec235d1a"
+      "bytes": 2226,
+      "sha256": "26617b328f0c0918ce4a5e4dd785f6412f9ba79d7c151294210b017a28f915a4"
     },
     {
       "path": "page_2/jellyfish_tentacles_shading.png",
-      "bytes": 11671,
-      "sha256": "af23c97a8d03a43ec20f22137414141190c888a7869b729d1ddcb6085d4ebe3e"
+      "bytes": 11889,
+      "sha256": "0893b07a090c6e964128c13ec868cad54c4e3083eee1693ddf2651fb51a836ef"
     },
     {
       "path": "page_2/narration.mp3",
