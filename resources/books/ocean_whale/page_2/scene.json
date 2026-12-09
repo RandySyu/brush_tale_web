@@ -1,0 +1,560 @@
+{
+  "pageIndex": 2,
+  "title": "遇見水母好朋友",
+  "durationMs": 11500,
+  "narrationText": "哇！一隻可愛的小水母輕飄飄地游過來打招呼，小鯨魚開心地吐出泡泡，和好朋友一起玩耍！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "海底珍珠灣背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "whale_body",
+      "name": "小鯨魚身體",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "whale_body_lineart.png",
+      "regionMapAsset": "whale_body_region_map.png",
+      "shadingAsset": "whale_body_shading.png",
+      "pivot": [
+        490.5,
+        446.1
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": -2.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 22,
+          "y": -28,
+          "rotationDeg": 4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2080,
+          "x": 25,
+          "y": -28,
+          "rotationDeg": 4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3900,
+          "x": 48,
+          "y": 8,
+          "rotationDeg": -2.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5800,
+          "x": 72,
+          "y": -34,
+          "rotationDeg": 4.5,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 6080,
+          "x": 75,
+          "y": -34,
+          "rotationDeg": 4.5,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8200,
+          "x": 58,
+          "y": 10,
+          "rotationDeg": -2.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9600,
+          "x": 65,
+          "y": -22,
+          "rotationDeg": 3.0,
+          "scaleX": 1.02,
+          "scaleY": 0.99,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 9880,
+          "x": 66,
+          "y": -22,
+          "rotationDeg": 3.0,
+          "scaleX": 1.02,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11500,
+          "x": 55,
+          "y": -6,
+          "rotationDeg": 1.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "whale_body_blink_lineart.png"
+      }
+    },
+    {
+      "id": "whale_tail",
+      "name": "小鯨魚尾巴",
+      "parentId": "whale_body",
+      "zIndex": 8,
+      "lineartAsset": "whale_tail_lineart.png",
+      "regionMapAsset": "whale_tail_region_map.png",
+      "shadingAsset": "whale_tail_shading.png",
+      "pivot": [
+        308.2,
+        424.5
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1100,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2200,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3500,
+          "rotationDeg": 13,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4800,
+          "rotationDeg": -11,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6200,
+          "rotationDeg": 13,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7600,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9000,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10400,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11500,
+          "rotationDeg": 0
+        }
+      ]
+    },
+    {
+      "id": "jellyfish_tentacles",
+      "name": "小水母觸手",
+      "parentId": "jellyfish_bell",
+      "zIndex": 18,
+      "lineartAsset": "jellyfish_tentacles_lineart.png",
+      "regionMapAsset": "jellyfish_tentacles_region_map.png",
+      "shadingAsset": "jellyfish_tentacles_shading.png",
+      "pivot": [
+        894.7,
+        329.7
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": -6,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1400,
+          "rotationDeg": 7,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2800,
+          "rotationDeg": -7,
+          "scaleY": 1.05,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4200,
+          "rotationDeg": 8,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5700,
+          "rotationDeg": -7,
+          "scaleY": 1.05,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7200,
+          "rotationDeg": 7,
+          "scaleY": 0.95,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8700,
+          "rotationDeg": -6,
+          "scaleY": 1.04,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10100,
+          "rotationDeg": 6,
+          "scaleY": 0.96,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11500,
+          "rotationDeg": -3,
+          "scaleY": 1.0
+        }
+      ]
+    },
+    {
+      "id": "jellyfish_bell",
+      "name": "小水母傘帽",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "jellyfish_bell_lineart.png",
+      "regionMapAsset": "jellyfish_bell_region_map.png",
+      "shadingAsset": "jellyfish_bell_shading.png",
+      "pivot": [
+        894.7,
+        284.0
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 115,
+          "y": -55,
+          "rotationDeg": -8,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 35,
+          "y": 15,
+          "rotationDeg": 6,
+          "scaleX": 1.06,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3600,
+          "x": -65,
+          "y": -28,
+          "rotationDeg": -7,
+          "scaleX": 0.95,
+          "scaleY": 1.06,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5600,
+          "x": -110,
+          "y": 22,
+          "rotationDeg": 7,
+          "scaleX": 1.06,
+          "scaleY": 0.94,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7600,
+          "x": -55,
+          "y": -32,
+          "rotationDeg": -6,
+          "scaleX": 0.96,
+          "scaleY": 1.05,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9600,
+          "x": -85,
+          "y": 12,
+          "rotationDeg": 5,
+          "scaleX": 1.05,
+          "scaleY": 0.95,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11500,
+          "x": -70,
+          "y": -10,
+          "rotationDeg": 2,
+          "scaleX": 1.0,
+          "scaleY": 1.0
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [
+    {
+      "id": "whale_skin",
+      "targets": [
+        {
+          "layerId": "whale_body",
+          "regionId": 1
+        },
+        {
+          "layerId": "whale_tail",
+          "regionId": 1
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "timeMs": 500,
+      "audioAsset": "../audio/sfx_sparkle.wav",
+      "volume": 0.75
+    },
+    {
+      "timeMs": 3400,
+      "audioAsset": "../audio/sfx_bubbles.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 6200,
+      "audioAsset": "../audio/sfx_sparkle.wav",
+      "volume": 0.7
+    },
+    {
+      "timeMs": 9400,
+      "audioAsset": "../audio/sfx_fanfare.wav",
+      "volume": 0.78
+    }
+  ],
+  "regionSemantics": {
+    "bg_water": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sand": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_surface": [
+      {
+        "layerId": "background",
+        "regionId": 3
+      }
+    ],
+    "bg_coral": [
+      {
+        "layerId": "background",
+        "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 23
+      },
+      {
+        "layerId": "background",
+        "regionId": 36
+      },
+      {
+        "layerId": "background",
+        "regionId": 55
+      },
+      {
+        "layerId": "background",
+        "regionId": 16
+      },
+      {
+        "layerId": "background",
+        "regionId": 29
+      },
+      {
+        "layerId": "background",
+        "regionId": 37
+      },
+      {
+        "layerId": "background",
+        "regionId": 46
+      },
+      {
+        "layerId": "background",
+        "regionId": 48
+      }
+    ],
+    "bg_seaweed": [
+      {
+        "layerId": "background",
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 13
+      },
+      {
+        "layerId": "background",
+        "regionId": 21
+      },
+      {
+        "layerId": "background",
+        "regionId": 25
+      },
+      {
+        "layerId": "background",
+        "regionId": 32
+      },
+      {
+        "layerId": "background",
+        "regionId": 39
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      },
+      {
+        "layerId": "background",
+        "regionId": 24
+      },
+      {
+        "layerId": "background",
+        "regionId": 31
+      },
+      {
+        "layerId": "background",
+        "regionId": 27
+      },
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      },
+      {
+        "layerId": "background",
+        "regionId": 22
+      },
+      {
+        "layerId": "background",
+        "regionId": 28
+      }
+    ],
+    "bg_bubbles": [
+      {
+        "layerId": "background",
+        "regionId": 40
+      },
+      {
+        "layerId": "background",
+        "regionId": 34
+      },
+      {
+        "layerId": "background",
+        "regionId": 45
+      },
+      {
+        "layerId": "background",
+        "regionId": 59
+      }
+    ],
+    "whale_cheek": [
+      {
+        "layerId": "whale_body",
+        "regionId": 7
+      }
+    ],
+    "whale_belly": [
+      {
+        "layerId": "whale_body",
+        "regionId": 2
+      }
+    ],
+    "whale_far_flipper": [
+      {
+        "layerId": "whale_body",
+        "regionId": 3
+      }
+    ],
+    "whale_spout": [
+      {
+        "layerId": "whale_body",
+        "regionId": 5
+      },
+      {
+        "layerId": "whale_body",
+        "regionId": 8
+      }
+    ],
+    "whale_skin": [
+      {
+        "layerId": "whale_body",
+        "regionId": 1
+      },
+      {
+        "layerId": "whale_tail",
+        "regionId": 1
+      }
+    ]
+  }
+}

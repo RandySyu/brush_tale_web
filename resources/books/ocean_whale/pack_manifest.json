@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ocean_whale",
+  "generatedAt": "2026-12-09T08:04:52.645489+00:00",
+  "fileCount": 52,
+  "totalBytes": 4176709,
+  "files": [
+    {
+      "path": "audio/bgm_ocean.wav",
+      "bytes": 423404,
+      "sha256": "4f91db5c3bcb76aa477c0a78c4b934bfcd844e7ca4eac69c85a832548f3a7e04"
+    },
+    {
+      "path": "audio/sfx_bubbles.wav",
+      "bytes": 41938,
+      "sha256": "cdb581f7ee912959a9d3a896cc0e5d959fa92036899441e1cab36eea18ddf9f9"
+    },
+    {
+      "path": "audio/sfx_fanfare.wav",
+      "bytes": 75014,
+      "sha256": "f0321e86c7c6587329ca3c0bbe5fa554e829bcdc2b000b93769d2c83da85cd76"
+    },
+    {
+      "path": "audio/sfx_sparkle.wav",
+      "bytes": 50758,
+      "sha256": "0f8a814a753e12bbcae04105f5076455c9f30e611ee0fc01b01a76eaa3e801d0"
+    },
+    {
+      "path": "audio/sfx_splash.wav",
+      "bytes": 28708,
+      "sha256": "e5899c75c403138f2a3d1fdefa6dfbef9b9851167c830433f208c2f96672ee7a"
+    },
+    {
+      "path": "book.json",
+      "bytes": 631,
+      "sha256": "e914c02185cf62ae59db104a67a15e7a51da688494a101c6e97ea471adf109ec"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 1704983,
+      "sha256": "0b2ffbe093425ad137cc5e07f89c002ff2c928718d07b9e96f9a07fd26bcb579"
+    },
+    {
+      "path": "page_0/background_lineart.png",
+      "bytes": 257638,
+      "sha256": "362c9ebce78afcc09bf3207e84efb2ae030b95b257b11d9cb3896352bc2cbc20"
+    },
+    {
+      "path": "page_0/background_region_map.png",
+      "bytes": 23818,
+      "sha256": "ecdc10e2281dc7ed48d0ec0126e539a86538e4e9e8e7561bf47da8a80c3c21ec"
+    },
+    {
+      "path": "page_0/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_0/blank_preview.png",
+      "bytes": 155240,
+      "sha256": "c63f114032975f26a416771055e06ff47b2c7fb02f1fa72ade4f61d58d33cf60"
+    },
+    {
+      "path": "page_0/narration.mp3",
+      "bytes": 58752,
+      "sha256": "3660019e2eb658fbbd8de15a23d617f5114db24d89907148b3767d7f6201f226"
+    },
+    {
+      "path": "page_0/scene.json",
+      "bytes": 8561,
+      "sha256": "7ac4dbae729d18cd7a1dcd7bffc9f67639a90626896b3da0111bbe84c99f1810"
+    },
+    {
+      "path": "page_0/whale_body_blink_lineart.png",
+      "bytes": 28709,
+      "sha256": "06aad393f15b35d0b3bd9ad17adb044a9bb414418a52d793639c146092ba70a5"
+    },
+    {
+      "path": "page_0/whale_body_lineart.png",
+      "bytes": 29624,
+      "sha256": "19238da06eb8556f585590d17a21d644f0d52e9ad7e1409d6a6013d517588f50"
+    },
+    {
+      "path": "page_0/whale_body_region_map.png",
+      "bytes": 5175,
+      "sha256": "21c9e0cd7121b05dcc8cba60320d547c0e91045670eba66d8b167dbc4d73b791"
+    },
+    {
+      "path": "page_0/whale_body_shading.png",
+      "bytes": 19838,
+      "sha256": "6de90238f054c9802bd76c495eed184d92fbe38afd0c428fee34362ee5f0f2e4"
+    },
+    {
+      "path": "page_0/whale_tail_lineart.png",
+      "bytes": 8717,
+      "sha256": "0643fc868d8caf765033637ac5aed6d8a02da14361fc7bcc0bfdf685e566e6a8"
+    },
+    {
+      "path": "page_0/whale_tail_region_map.png",
+      "bytes": 2030,
+      "sha256": "0c447f2fe9988c0df229c6260badfd03df9346d17670b25dc9f3bb8e3be64b93"
+    },
+    {
+      "path": "page_0/whale_tail_shading.png",
+      "bytes": 11202,
+      "sha256": "a0476c8f1d9903e4f014e54356d119e533a887926ec6bdbae1618460f2cf41c5"
+    },
+    {
+      "path": "page_1/background_lineart.png",
+      "bytes": 266209,
+      "sha256": "c4142c090db1fc13863c8a8dee03492862a0773c54a8fa4c2fe773ec3a683c26"
+    },
+    {
+      "path": "page_1/background_region_map.png",
+      "bytes": 24618,
+      "sha256": "088397b3669a965816362201337364d8cf6d5fd9d6038aaa24eb34e1a9ca3765"
+    },
+    {
+      "path": "page_1/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_1/blank_preview.png",
+      "bytes": 153156,
+      "sha256": "6dbb1d8e4c6402c0bc740c83e9c114d5c12ef57ebe63898f1a0549a66cf10a78"
+    },
+    {
+      "path": "page_1/narration.mp3",
+      "bytes": 56160,
+      "sha256": "c6cd8d031c3250fb816291df4929217518ff11b38e37c94c0f5304c9b524b2c0"
+    },
+    {
+      "path": "page_1/scene.json",
+      "bytes": 7686,
+      "sha256": "4c16ca5edf67db002aaedad4c35432e4efe2a1a59052b911e257ff08c2fac969"
+    },
+    {
+      "path": "page_1/whale_body_blink_lineart.png",
+      "bytes": 25254,
+      "sha256": "7143d117f21ae0d87e5c112db47853919d1c7237c4230c426dfe35a61697dafe"
+    },
+    {
+      "path": "page_1/whale_body_lineart.png",
+      "bytes": 26437,
+      "sha256": "f1a7be00d542030f26b5db5c289d27adf9680064e399474bda215fcba8ad9371"
+    },
+    {
+      "path": "page_1/whale_body_region_map.png",
+      "bytes": 4538,
+      "sha256": "bd6d556a4b149c50de648bab38dbfd1f1f007be0635f19c2869351b4bc5b814e"
+    },
+    {
+      "path": "page_1/whale_body_shading.png",
+      "bytes": 17160,
+      "sha256": "e3efd7bbf28867bebc8f3a871ea517d9dd8274ae40eb1694db4ee289a6946d5e"
+    },
+    {
+      "path": "page_1/whale_tail_lineart.png",
+      "bytes": 7625,
+      "sha256": "e716dcffe5de07d4d008aaae000cfcd9434b6a413e7efd25382d8c8875266ebd"
+    },
+    {
+      "path": "page_1/whale_tail_region_map.png",
+      "bytes": 1815,
+      "sha256": "ce2ccafc6a586421b731a7faae9bb7911ae8020bf073a64d9f9a8eb0a8e49a42"
+    },
+    {
+      "path": "page_1/whale_tail_shading.png",
+      "bytes": 10677,
+      "sha256": "4da4c52031e8ee731cd04cdff6a7a3c290982f00010b477f635b728e44dbe0c4"
+    },
+    {
+      "path": "page_2/background_lineart.png",
+      "bytes": 197782,
+      "sha256": "ce9273db07742d93aa6f471ba1d78957203b4f661ac718647c41bcabdf5fc62d"
+    },
+    {
+      "path": "page_2/background_region_map.png",
+      "bytes": 20104,
+      "sha256": "4e47c14c69d714924182c0742a113e7e833ab6b414054e6b4a61a1f23eb14ac4"
+    },
+    {
+      "path": "page_2/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_2/blank_preview.png",
+      "bytes": 136022,
+      "sha256": "7d31125959518a5c659aceeee2d5a807f080ea31c4ded02736bca1f2e01791b1"
+    },
+    {
+      "path": "page_2/jellyfish_bell_lineart.png",
+      "bytes": 13044,
+      "sha256": "b1c5056d291301d2516e0933d9f6aaa1256a820a29f42d76986c169156325890"
+    },
+    {
+      "path": "page_2/jellyfish_bell_region_map.png",
+      "bytes": 2541,
+      "sha256": "62a73c4459794fbda0c5257a366789127c231f6d2bad727c55ad77f220b09d45"
+    },
+    {
+      "path": "page_2/jellyfish_bell_shading.png",
+      "bytes": 11143,
+      "sha256": "feaf451dfd8a2b2e971a503058807bc53b7ad8bf3c9c1f29d11aceacbc182f1d"
+    },
+    {
+      "path": "page_2/jellyfish_tentacles_lineart.png",
+      "bytes": 9989,
+      "sha256": "4c47be45852546a9e0fe00d681459e0f4d56c551b64fb53ac1eb861ba02f2252"
+    },
+    {
+      "path": "page_2/jellyfish_tentacles_region_map.png",
+      "bytes": 2191,
+      "sha256": "7e31829b809da7781a4d15617d014c42269debedc426d455df7a5251ec235d1a"
+    },
+    {
+      "path": "page_2/jellyfish_tentacles_shading.png",
+      "bytes": 11671,
+      "sha256": "af23c97a8d03a43ec20f22137414141190c888a7869b729d1ddcb6085d4ebe3e"
+    },
+    {
+      "path": "page_2/narration.mp3",
+      "bytes": 62352,
+      "sha256": "6b9f3b365f714ca6a524aef331de8f45e9212aaefe932f94d3fc30754f9a7139"
+    },
+    {
+      "path": "page_2/scene.json",
+      "bytes": 11745,
+      "sha256": "e51d8e126b676d29dac45e7ee2612676a5f839b1fbc92d5a0ce664d54a9c97cf"
+    },
+    {
+      "path": "page_2/whale_body_blink_lineart.png",
+      "bytes": 25780,
+      "sha256": "611118ab07b96668144afa49997aa973c59a281eb63fbf9d798a1dd1a9d72c2f"
+    },
+    {
+      "path": "page_2/whale_body_lineart.png",
+      "bytes": 26669,
+      "sha256": "0adc0cd45eabf481336c5fdad8735def7bc5721d947d48df57a5c09286b4d3ba"
+    },
+    {
+      "path": "page_2/whale_body_region_map.png",
+      "bytes": 4358,
+      "sha256": "4d5fb0a7ca0559069c8f9912bed0e8e0ab20279d51af8ba3a38d0f863d8aed23"
+    },
+    {
+      "path": "page_2/whale_body_shading.png",
+      "bytes": 16669,
+      "sha256": "2bb2b51f6311cfad571784ff4009dbad0e4d2e53e0ee4eb0051a15882fe48e2f"
+    },
+    {
+      "path": "page_2/whale_tail_lineart.png",
+      "bytes": 8121,
+      "sha256": "d419df33d448bb5a5948ed1bcb6e708aeee6db058e66dcc7d6c0704f55cccef4"
+    },
+    {
+      "path": "page_2/whale_tail_region_map.png",
+      "bytes": 1948,
+      "sha256": "00f192a9636f04df75ff49ef4ef0b7452d7a9464733de977dce01c82b3cc02ee"
+    },
+    {
+      "path": "page_2/whale_tail_shading.png",
+      "bytes": 10393,
+      "sha256": "7812abd6142a5911dd8e042dea14456ade536585a96f53b07ab936fef7edb036"
+    }
+  ]
+}

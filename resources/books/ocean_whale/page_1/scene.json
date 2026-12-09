@@ -1,0 +1,378 @@
+{
+  "pageIndex": 1,
+  "title": "悠游珊瑚花園",
+  "durationMs": 10500,
+  "narrationText": "小鯨魚開心地游進繽紛的珊瑚花園，一邊搖頭晃尾，一邊欣賞漂亮的海星和圓圓大貝殼！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "slide",
+  "layers": [
+    {
+      "id": "background",
+      "name": "繽紛珊瑚花園背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "whale_body",
+      "name": "小鯨魚身體",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "whale_body_lineart.png",
+      "regionMapAsset": "whale_body_region_map.png",
+      "shadingAsset": "whale_body_shading.png",
+      "pivot": [
+        465.7,
+        350.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": -65,
+          "y": 10,
+          "rotationDeg": -3.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 35,
+          "y": -28,
+          "rotationDeg": 3.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2060,
+          "x": 50,
+          "y": -30,
+          "rotationDeg": 3.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4000,
+          "x": 165,
+          "y": 24,
+          "rotationDeg": -3.5,
+          "scaleX": 0.98,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6000,
+          "x": 285,
+          "y": -32,
+          "rotationDeg": 4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 6260,
+          "x": 300,
+          "y": -30,
+          "rotationDeg": 4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8400,
+          "x": 405,
+          "y": 14,
+          "rotationDeg": -2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.01,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10500,
+          "x": 445,
+          "y": -8,
+          "rotationDeg": 1.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "whale_body_blink_lineart.png"
+      }
+    },
+    {
+      "id": "whale_tail",
+      "name": "小鯨魚尾巴",
+      "parentId": "whale_body",
+      "zIndex": 8,
+      "lineartAsset": "whale_tail_lineart.png",
+      "regionMapAsset": "whale_tail_region_map.png",
+      "shadingAsset": "whale_tail_shading.png",
+      "pivot": [
+        266.2,
+        330.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "rotationDeg": 0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1000,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3100,
+          "rotationDeg": 13,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4300,
+          "rotationDeg": -11,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5500,
+          "rotationDeg": 12,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6800,
+          "rotationDeg": -10,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8100,
+          "rotationDeg": 11,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9400,
+          "rotationDeg": -8,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10500,
+          "rotationDeg": 0
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [
+    {
+      "id": "whale_skin",
+      "targets": [
+        {
+          "layerId": "whale_body",
+          "regionId": 1
+        },
+        {
+          "layerId": "whale_tail",
+          "regionId": 1
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "timeMs": 450,
+      "audioAsset": "../audio/sfx_splash.wav",
+      "volume": 0.7
+    },
+    {
+      "timeMs": 3600,
+      "audioAsset": "../audio/sfx_bubbles.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 6800,
+      "audioAsset": "../audio/sfx_splash.wav",
+      "volume": 0.68
+    }
+  ],
+  "regionSemantics": {
+    "bg_water": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sand": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_surface": [
+      {
+        "layerId": "background",
+        "regionId": 3
+      }
+    ],
+    "bg_coral": [
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 9
+      },
+      {
+        "layerId": "background",
+        "regionId": 13
+      },
+      {
+        "layerId": "background",
+        "regionId": 34
+      },
+      {
+        "layerId": "background",
+        "regionId": 47
+      },
+      {
+        "layerId": "background",
+        "regionId": 35
+      },
+      {
+        "layerId": "background",
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 8
+      }
+    ],
+    "bg_seaweed": [
+      {
+        "layerId": "background",
+        "regionId": 20
+      },
+      {
+        "layerId": "background",
+        "regionId": 25
+      },
+      {
+        "layerId": "background",
+        "regionId": 28
+      },
+      {
+        "layerId": "background",
+        "regionId": 32
+      },
+      {
+        "layerId": "background",
+        "regionId": 17
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      },
+      {
+        "layerId": "background",
+        "regionId": 24
+      },
+      {
+        "layerId": "background",
+        "regionId": 29
+      },
+      {
+        "layerId": "background",
+        "regionId": 15
+      },
+      {
+        "layerId": "background",
+        "regionId": 33
+      }
+    ],
+    "bg_bubbles": [
+      {
+        "layerId": "background",
+        "regionId": 40
+      },
+      {
+        "layerId": "background",
+        "regionId": 56
+      },
+      {
+        "layerId": "background",
+        "regionId": 37
+      }
+    ],
+    "whale_cheek": [
+      {
+        "layerId": "whale_body",
+        "regionId": 9
+      }
+    ],
+    "whale_belly": [
+      {
+        "layerId": "whale_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "whale_body",
+        "regionId": 5
+      },
+      {
+        "layerId": "whale_body",
+        "regionId": 6
+      },
+      {
+        "layerId": "whale_body",
+        "regionId": 12
+      }
+    ],
+    "whale_far_flipper": [
+      {
+        "layerId": "whale_body",
+        "regionId": 3
+      }
+    ],
+    "whale_spout": [
+      {
+        "layerId": "whale_body",
+        "regionId": 4
+      },
+      {
+        "layerId": "whale_body",
+        "regionId": 10
+      }
+    ],
+    "whale_skin": [
+      {
+        "layerId": "whale_body",
+        "regionId": 1
+      },
+      {
+        "layerId": "whale_tail",
+        "regionId": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ocean_whale",
+  "title": "小鯨魚的海洋奇遇",
+  "subtitle": "替小鯨魚上色，陪牠游進繽紛珊瑚灣、認識可愛的海洋新朋友！",
+  "coverAsset": "cover.png",
+  "bgmAsset": "audio/bgm_ocean.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "早安！小鯨魚",
+      "sceneManifest": "page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "悠游珊瑚花園",
+      "sceneManifest": "page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "遇見水母好朋友",
+      "sceneManifest": "page_2/scene.json"
+    }
+  ]
+}
