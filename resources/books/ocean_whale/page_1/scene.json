@@ -237,65 +237,41 @@
     "bg_coral": [
       {
         "layerId": "background",
-        "regionId": 7
-      },
-      {
-        "layerId": "background",
-        "regionId": 9
-      },
-      {
-        "layerId": "background",
-        "regionId": 13
-      },
-      {
-        "layerId": "background",
-        "regionId": 34
-      },
-      {
-        "layerId": "background",
-        "regionId": 47
-      },
-      {
-        "layerId": "background",
-        "regionId": 35
-      },
-      {
-        "layerId": "background",
-        "regionId": 12
+        "regionId": 6
       },
       {
         "layerId": "background",
         "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      },
+      {
+        "layerId": "background",
+        "regionId": 44
+      },
+      {
+        "layerId": "background",
+        "regionId": 62
+      },
+      {
+        "layerId": "background",
+        "regionId": 48
+      },
+      {
+        "layerId": "background",
+        "regionId": 26
+      },
+      {
+        "layerId": "background",
+        "regionId": 15
       }
     ],
     "bg_seaweed": [
       {
         "layerId": "background",
-        "regionId": 20
-      },
-      {
-        "layerId": "background",
-        "regionId": 25
-      },
-      {
-        "layerId": "background",
-        "regionId": 28
-      },
-      {
-        "layerId": "background",
-        "regionId": 32
-      },
-      {
-        "layerId": "background",
-        "regionId": 17
-      },
-      {
-        "layerId": "background",
         "regionId": 18
-      },
-      {
-        "layerId": "background",
-        "regionId": 24
       },
       {
         "layerId": "background",
@@ -303,17 +279,15 @@
       },
       {
         "layerId": "background",
-        "regionId": 15
+        "regionId": 37
       },
       {
         "layerId": "background",
-        "regionId": 33
-      }
-    ],
-    "bg_bubbles": [
+        "regionId": 123
+      },
       {
         "layerId": "background",
-        "regionId": 40
+        "regionId": 42
       },
       {
         "layerId": "background",
@@ -321,7 +295,41 @@
       },
       {
         "layerId": "background",
-        "regionId": 37
+        "regionId": 16
+      },
+      {
+        "layerId": "background",
+        "regionId": 59
+      },
+      {
+        "layerId": "background",
+        "regionId": 25
+      },
+      {
+        "layerId": "background",
+        "regionId": 39
+      },
+      {
+        "layerId": "background",
+        "regionId": 46
+      },
+      {
+        "layerId": "background",
+        "regionId": 43
+      }
+    ],
+    "bg_bubbles": [
+      {
+        "layerId": "background",
+        "regionId": 52
+      },
+      {
+        "layerId": "background",
+        "regionId": 70
+      },
+      {
+        "layerId": "background",
+        "regionId": 47
       }
     ],
     "whale_cheek": [

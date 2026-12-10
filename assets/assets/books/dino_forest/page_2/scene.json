@@ -929,13 +929,13 @@
     "bg_sun": [
       {
         "layerId": "background",
-        "regionId": 13
+        "regionId": 14
       }
     ],
     "bg_clouds": [
       {
         "layerId": "background",
-        "regionId": 15
+        "regionId": 16
       },
       {
         "layerId": "background",
@@ -943,7 +943,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 20
+        "regionId": 21
       }
     ],
     "bg_grass": [
@@ -967,11 +967,11 @@
       },
       {
         "layerId": "background",
-        "regionId": 36
+        "regionId": 37
       },
       {
         "layerId": "background",
-        "regionId": 37
+        "regionId": 38
       }
     ],
     "bg_tree_trunk": [
@@ -981,7 +981,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 19
+        "regionId": 20
       },
       {
         "layerId": "background",
@@ -1003,7 +1003,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 18
+        "regionId": 19
       },
       {
         "layerId": "background",
@@ -1013,27 +1013,31 @@
     "bg_bushes": [
       {
         "layerId": "background",
+        "regionId": 114
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      },
+      {
+        "layerId": "background",
+        "regionId": 24
+      },
+      {
+        "layerId": "background",
         "regionId": 17
       },
       {
         "layerId": "background",
+        "regionId": 31
+      },
+      {
+        "layerId": "background",
+        "regionId": 26
+      },
+      {
+        "layerId": "background",
         "regionId": 23
-      },
-      {
-        "layerId": "background",
-        "regionId": 16
-      },
-      {
-        "layerId": "background",
-        "regionId": 29
-      },
-      {
-        "layerId": "background",
-        "regionId": 25
-      },
-      {
-        "layerId": "background",
-        "regionId": 21
       }
     ],
     "dino_belly": [

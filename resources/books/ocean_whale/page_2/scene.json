@@ -411,19 +411,49 @@
       },
       {
         "layerId": "background",
-        "regionId": 23
+        "regionId": 27
       },
       {
         "layerId": "background",
-        "regionId": 36
+        "regionId": 42
       },
       {
         "layerId": "background",
-        "regionId": 55
+        "regionId": 67
       },
       {
         "layerId": "background",
-        "regionId": 16
+        "regionId": 17
+      },
+      {
+        "layerId": "background",
+        "regionId": 35
+      },
+      {
+        "layerId": "background",
+        "regionId": 43
+      },
+      {
+        "layerId": "background",
+        "regionId": 58
+      },
+      {
+        "layerId": "background",
+        "regionId": 54
+      }
+    ],
+    "bg_seaweed": [
+      {
+        "layerId": "background",
+        "regionId": 13
+      },
+      {
+        "layerId": "background",
+        "regionId": 14
+      },
+      {
+        "layerId": "background",
+        "regionId": 25
       },
       {
         "layerId": "background",
@@ -435,57 +465,23 @@
       },
       {
         "layerId": "background",
-        "regionId": 46
-      },
-      {
-        "layerId": "background",
         "regionId": 48
-      }
-    ],
-    "bg_seaweed": [
-      {
-        "layerId": "background",
-        "regionId": 12
       },
       {
         "layerId": "background",
-        "regionId": 13
+        "regionId": 40
       },
       {
         "layerId": "background",
-        "regionId": 21
+        "regionId": 98
       },
       {
         "layerId": "background",
-        "regionId": 25
+        "regionId": 30
       },
       {
         "layerId": "background",
-        "regionId": 32
-      },
-      {
-        "layerId": "background",
-        "regionId": 39
-      },
-      {
-        "layerId": "background",
-        "regionId": 18
-      },
-      {
-        "layerId": "background",
-        "regionId": 24
-      },
-      {
-        "layerId": "background",
-        "regionId": 31
-      },
-      {
-        "layerId": "background",
-        "regionId": 27
-      },
-      {
-        "layerId": "background",
-        "regionId": 7
+        "regionId": 36
       },
       {
         "layerId": "background",
@@ -493,29 +489,41 @@
       },
       {
         "layerId": "background",
-        "regionId": 22
+        "regionId": 32
       },
       {
         "layerId": "background",
-        "regionId": 28
-      }
-    ],
-    "bg_bubbles": [
+        "regionId": 10
+      },
       {
         "layerId": "background",
-        "regionId": 40
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 26
       },
       {
         "layerId": "background",
         "regionId": 34
-      },
+      }
+    ],
+    "bg_bubbles": [
       {
         "layerId": "background",
         "regionId": 45
       },
       {
         "layerId": "background",
-        "regionId": 59
+        "regionId": 39
+      },
+      {
+        "layerId": "background",
+        "regionId": 51
+      },
+      {
+        "layerId": "background",
+        "regionId": 71
       }
     ],
     "whale_cheek": [
