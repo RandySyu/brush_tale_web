@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "bookId": "lightning_racer",
-  "generatedAt": "2026-12-21T03:47:10.271331+00:00",
+  "generatedAt": "2026-12-21T07:03:56.600694+00:00",
   "fileCount": 40,
-  "totalBytes": 4246790,
+  "totalBytes": 4248209,
   "files": [
     {
       "path": "audio/bgm_racer.wav",
@@ -42,13 +42,13 @@
     },
     {
       "path": "page_0/background_lineart.png",
-      "bytes": 158210,
-      "sha256": "d9888346cc625119fff9e4afa9f02f795d1c9b017a1442170978d303f3661847"
+      "bytes": 158299,
+      "sha256": "888a34f2881969b0ccb9a9958e85b9a1475ec9761ca9e228539af039ed501f47"
     },
     {
       "path": "page_0/background_region_map.png",
-      "bytes": 16391,
-      "sha256": "ff4fef759cb3415bfcee0733a2302bcb650c8312cde4a2c202185d13afe4c3d8"
+      "bytes": 16892,
+      "sha256": "c7b27d6f376df24edcb6c8771567c52fa759261d276605664e9da9301e79b278"
     },
     {
       "path": "page_0/background_shading.png",
@@ -57,8 +57,8 @@
     },
     {
       "path": "page_0/blank_preview.png",
-      "bytes": 113770,
-      "sha256": "024113bde9a6a7390d0a7bd9d9d7ee2bdfd2dcfcf1609b8ef2e3c5963f8350d9"
+      "bytes": 113559,
+      "sha256": "08d3e16245e8c6296af806b6ca37658c5bbaa5b0410f77e6f2dbcad56cbdf946"
     },
     {
       "path": "page_0/narration.mp3",
@@ -88,17 +88,17 @@
     {
       "path": "page_0/scene.json",
       "bytes": 7224,
-      "sha256": "9f756e9f06fed2f2acbc5081c9801a903f17d88a6eeec5a4035cf4f4695ba154"
+      "sha256": "a0ea6670e5cbcc637d4ecbabd90ccc18d81d6d0c88853c1fdd16250771d76dc3"
     },
     {
       "path": "page_1/background_lineart.png",
-      "bytes": 223239,
-      "sha256": "c91d4dd1283eb001c6322fd2906a514126a6dd665d1852065d6ac64b2701d2d8"
+      "bytes": 223293,
+      "sha256": "899d5b980a2e1628e95ff4f0d0c50a236024e93dc931223ad0ff095397f6c4d8"
     },
     {
       "path": "page_1/background_region_map.png",
-      "bytes": 23369,
-      "sha256": "4850bd83c5047a35117138c1606f68a05f8e9084be839664626e11c899e36bb0"
+      "bytes": 24227,
+      "sha256": "e25ebe717d41d4721353c7847fca8fbf6f10e63fbc6c5ae84fac0cd9451bfca8"
     },
     {
       "path": "page_1/background_shading.png",
@@ -107,8 +107,8 @@
     },
     {
       "path": "page_1/blank_preview.png",
-      "bytes": 132524,
-      "sha256": "31ef054e093b41ae25e2484dfdd2bd10a30d06540638775b6941ec990e296aff"
+      "bytes": 132578,
+      "sha256": "3735734e298c0e58bb84f78d8361825f794395330c32f49bea949745c6033ba1"
     },
     {
       "path": "page_1/narration.mp3",
@@ -137,8 +137,8 @@
     },
     {
       "path": "page_1/scene.json",
-      "bytes": 7278,
-      "sha256": "b1534baf33a8d6d32c13a9e020f84be28f390f89ed43551c07784062c9f5d4b5"
+      "bytes": 7352,
+      "sha256": "8a0fa31a0123d904204adffea5ec67a97a4f95bdcf3e03dc27eb9715dbcd577f"
     },
     {
       "path": "page_2/background_lineart.png",

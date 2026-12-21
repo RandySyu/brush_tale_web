@@ -177,7 +177,7 @@
     "bg_sun": [
       {
         "layerId": "background",
-        "regionId": 20
+        "regionId": 19
       }
     ],
     "bg_clouds": [
@@ -187,7 +187,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 21
+        "regionId": 20
       },
       {
         "layerId": "background",
@@ -205,7 +205,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 18
+        "regionId": 17
       },
       {
         "layerId": "background",
@@ -213,15 +213,15 @@
       },
       {
         "layerId": "background",
-        "regionId": 17
-      },
-      {
-        "layerId": "background",
         "regionId": 16
       },
       {
         "layerId": "background",
-        "regionId": 19
+        "regionId": 15
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
       },
       {
         "layerId": "background",
@@ -259,7 +259,7 @@
       },
       {
         "layerId": "background",
-        "regionId": 23
+        "regionId": 22
       }
     ],
     "racer_paint": [
