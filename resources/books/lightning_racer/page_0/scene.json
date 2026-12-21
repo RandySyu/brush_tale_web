@@ -1,0 +1,360 @@
+{
+  "pageIndex": 0,
+  "title": "早安！閃電小賽車",
+  "durationMs": 12000,
+  "narrationText": "早安！閃電小賽車發動引擎噗噗響，在陽光紅岩小鎮暖好輪胎，準備出發去公路大冒險囉！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "陽光紅岩小鎮起點背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "racer_body",
+      "name": "小賽車車身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "racer_body_lineart.png",
+      "regionMapAsset": "racer_body_region_map.png",
+      "shadingAsset": "racer_body_shading.png",
+      "pivot": [
+        640.2,
+        466.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1200,
+          "x": 0,
+          "y": -12,
+          "rotationDeg": -2.2,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 1480,
+          "x": 0,
+          "y": -12,
+          "rotationDeg": -2.2,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2600,
+          "x": 5,
+          "y": 4,
+          "rotationDeg": 2.0,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4200,
+          "x": -5,
+          "y": -18,
+          "rotationDeg": -3.2,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5600,
+          "x": 6,
+          "y": 4,
+          "rotationDeg": 2.2,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 5880,
+          "x": 6,
+          "y": 3,
+          "rotationDeg": 2.2,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7600,
+          "x": -5,
+          "y": -14,
+          "rotationDeg": -2.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9200,
+          "x": 5,
+          "y": 4,
+          "rotationDeg": 1.8,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 9480,
+          "x": 5,
+          "y": 3,
+          "rotationDeg": 1.8,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12000,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "racer_body_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 450,
+      "audioAsset": "../audio/sfx_vroom.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 4200,
+      "audioAsset": "../audio/sfx_honk.wav",
+      "volume": 0.68
+    },
+    {
+      "timeMs": 8200,
+      "audioAsset": "../audio/sfx_vroom.wav",
+      "volume": 0.7
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 20
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 10
+      },
+      {
+        "layerId": "background",
+        "regionId": 21
+      },
+      {
+        "layerId": "background",
+        "regionId": 13
+      }
+    ],
+    "bg_mesa": [
+      {
+        "layerId": "background",
+        "regionId": 5
+      },
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      },
+      {
+        "layerId": "background",
+        "regionId": 27
+      },
+      {
+        "layerId": "background",
+        "regionId": 17
+      },
+      {
+        "layerId": "background",
+        "regionId": 16
+      },
+      {
+        "layerId": "background",
+        "regionId": 19
+      },
+      {
+        "layerId": "background",
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 29
+      },
+      {
+        "layerId": "background",
+        "regionId": 34
+      }
+    ],
+    "bg_desert": [
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      }
+    ],
+    "bg_road": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_cactus": [
+      {
+        "layerId": "background",
+        "regionId": 14
+      },
+      {
+        "layerId": "background",
+        "regionId": 23
+      }
+    ],
+    "racer_paint": [
+      {
+        "layerId": "racer_body",
+        "regionId": 1
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 10
+      }
+    ],
+    "racer_bumper": [
+      {
+        "layerId": "racer_body",
+        "regionId": 4
+      }
+    ],
+    "racer_bolt": [
+      {
+        "layerId": "racer_body",
+        "regionId": 8
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 38
+      }
+    ],
+    "racer_star": [
+      {
+        "layerId": "racer_body",
+        "regionId": 40
+      }
+    ],
+    "racer_badge_ring": [
+      {
+        "layerId": "racer_body",
+        "regionId": 32
+      }
+    ],
+    "racer_spoiler": [
+      {
+        "layerId": "racer_body",
+        "regionId": 13
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 18
+      }
+    ],
+    "racer_headlights": [
+      {
+        "layerId": "racer_body",
+        "regionId": 11
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 24
+      }
+    ],
+    "racer_tires": [
+      {
+        "layerId": "racer_body",
+        "regionId": 6
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 9
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 7
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 17
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 37
+      }
+    ],
+    "racer_rims": [
+      {
+        "layerId": "racer_body",
+        "regionId": 42
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 50
+      }
+    ]
+  }
+}

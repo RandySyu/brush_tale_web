@@ -1,0 +1,26 @@
+{
+  "id": "lightning_racer",
+  "title": "閃電小賽車的公路大冒險",
+  "subtitle": "替閃電小賽車上色，一起奔馳紅岩公路、衝向歡樂終點線！",
+  "coverAsset": "cover.png",
+  "bgmAsset": "audio/bgm_racer.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "早安！閃電小賽車",
+      "sceneManifest": "page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "奔馳紅岩公路",
+      "sceneManifest": "page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "終點線的歡呼！",
+      "sceneManifest": "page_2/scene.json"
+    }
+  ]
+}

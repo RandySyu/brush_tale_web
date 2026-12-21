@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "bookId": "lightning_racer",
+  "generatedAt": "2026-12-21T03:47:10.271331+00:00",
+  "fileCount": 40,
+  "totalBytes": 4246790,
+  "files": [
+    {
+      "path": "audio/bgm_racer.wav",
+      "bytes": 423404,
+      "sha256": "d2b4df0adf4821784e6a082179c15932815d6d0164ca788b34a022c3ef0597b3"
+    },
+    {
+      "path": "audio/sfx_fanfare.wav",
+      "bytes": 79424,
+      "sha256": "a1d3d05fbbf99dbd7481a8229c79c531bbfdbdf27a5a4e600951c581591de62f"
+    },
+    {
+      "path": "audio/sfx_honk.wav",
+      "bytes": 27386,
+      "sha256": "3ae8dc5a4956457ad3c323a87d508d409be724ce1f7a2c83c84fd326983c3f4c"
+    },
+    {
+      "path": "audio/sfx_vroom.wav",
+      "bytes": 41938,
+      "sha256": "e0acb9efb858e5eaefba8d517a7c5db05d9ea353608f9bf65c10d506bf994fd1"
+    },
+    {
+      "path": "audio/sfx_whoosh.wav",
+      "bytes": 31796,
+      "sha256": "c25bb60af6ee12e6527d61b46ee66ca888fccf99679b1713aae5a8eaefb5ba71"
+    },
+    {
+      "path": "book.json",
+      "bytes": 644,
+      "sha256": "8e063038aac864965a7017b26bd436f251e1cbdb84eb6d23fbef4021b6568342"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 1807244,
+      "sha256": "ca0689230b75b73151ffddc1cb016f18270f8fa8c1e33d2d19b7d618608a24a7"
+    },
+    {
+      "path": "page_0/background_lineart.png",
+      "bytes": 158210,
+      "sha256": "d9888346cc625119fff9e4afa9f02f795d1c9b017a1442170978d303f3661847"
+    },
+    {
+      "path": "page_0/background_region_map.png",
+      "bytes": 16391,
+      "sha256": "ff4fef759cb3415bfcee0733a2302bcb650c8312cde4a2c202185d13afe4c3d8"
+    },
+    {
+      "path": "page_0/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_0/blank_preview.png",
+      "bytes": 113770,
+      "sha256": "024113bde9a6a7390d0a7bd9d9d7ee2bdfd2dcfcf1609b8ef2e3c5963f8350d9"
+    },
+    {
+      "path": "page_0/narration.mp3",
+      "bytes": 64080,
+      "sha256": "eabcb37b70a99940db9846210ce88c37a22dec60bc4521a092f62c1d83606a1f"
+    },
+    {
+      "path": "page_0/racer_body_blink_lineart.png",
+      "bytes": 63978,
+      "sha256": "46a848a4477676aa134af8f4b1ac384806b85ff9b67ce1af0a7a4e1956ce5255"
+    },
+    {
+      "path": "page_0/racer_body_lineart.png",
+      "bytes": 65033,
+      "sha256": "a38869181b124fcab9e503ce36d5172445d3ba22d9a512714b463201e313d560"
+    },
+    {
+      "path": "page_0/racer_body_region_map.png",
+      "bytes": 9524,
+      "sha256": "ced782e2cbc4ed366e860db1764b54b64f58e1e2f4f670d02ab80ccc4bbc843a"
+    },
+    {
+      "path": "page_0/racer_body_shading.png",
+      "bytes": 21317,
+      "sha256": "2bd5539abcc5691f8536573f64c20c2589150b37f31f4cdd6f8b747f36934b9a"
+    },
+    {
+      "path": "page_0/scene.json",
+      "bytes": 7224,
+      "sha256": "9f756e9f06fed2f2acbc5081c9801a903f17d88a6eeec5a4035cf4f4695ba154"
+    },
+    {
+      "path": "page_1/background_lineart.png",
+      "bytes": 223239,
+      "sha256": "c91d4dd1283eb001c6322fd2906a514126a6dd665d1852065d6ac64b2701d2d8"
+    },
+    {
+      "path": "page_1/background_region_map.png",
+      "bytes": 23369,
+      "sha256": "4850bd83c5047a35117138c1606f68a05f8e9084be839664626e11c899e36bb0"
+    },
+    {
+      "path": "page_1/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_1/blank_preview.png",
+      "bytes": 132524,
+      "sha256": "31ef054e093b41ae25e2484dfdd2bd10a30d06540638775b6941ec990e296aff"
+    },
+    {
+      "path": "page_1/narration.mp3",
+      "bytes": 62928,
+      "sha256": "751a29f56e52a85e7a1321bac2f5ced01dfba5cd46727d4029799f53adf8368a"
+    },
+    {
+      "path": "page_1/racer_body_blink_lineart.png",
+      "bytes": 56596,
+      "sha256": "351f81d86c8f3d0c485c75a2093617161aca5dd222b5158e53e1acf781958d94"
+    },
+    {
+      "path": "page_1/racer_body_lineart.png",
+      "bytes": 57414,
+      "sha256": "3eee43ba455c8bfbf7c0101f2b7c65bd37a5a3345f81b116b9882aacf4e51c39"
+    },
+    {
+      "path": "page_1/racer_body_region_map.png",
+      "bytes": 8808,
+      "sha256": "2604a125292287ad6fe5617c3df475309f28e176ae085ed5bbc6726856748b60"
+    },
+    {
+      "path": "page_1/racer_body_shading.png",
+      "bytes": 19984,
+      "sha256": "6bd4e9c89f60eb701c8b1e1b9283b82b0f95417bafe68845afcf44de5fc51589"
+    },
+    {
+      "path": "page_1/scene.json",
+      "bytes": 7278,
+      "sha256": "b1534baf33a8d6d32c13a9e020f84be28f390f89ed43551c07784062c9f5d4b5"
+    },
+    {
+      "path": "page_2/background_lineart.png",
+      "bytes": 207129,
+      "sha256": "fb85a8b86285a11e48779a3b907227a699879a8e4dc211e5e40e50ced0c7a8c4"
+    },
+    {
+      "path": "page_2/background_region_map.png",
+      "bytes": 25335,
+      "sha256": "4776a04358c47edc1f5d24f196731aad74e0845e040d826800d8e00e48327149"
+    },
+    {
+      "path": "page_2/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_2/blank_preview.png",
+      "bytes": 135434,
+      "sha256": "63b1a4dfd66135730ece81ab5a4da7434ea214fe4f3ac344ba02888020bc5fdf"
+    },
+    {
+      "path": "page_2/narration.mp3",
+      "bytes": 66384,
+      "sha256": "8e98a5317aa71e9147f569918f71d0cf5d4cb09314a39b17518ce69edbb75b7c"
+    },
+    {
+      "path": "page_2/racer_body_blink_lineart.png",
+      "bytes": 52031,
+      "sha256": "c20142465eb7e0d75331b257575fe6257faa45e79d3c998dd174e88ca27d7362"
+    },
+    {
+      "path": "page_2/racer_body_lineart.png",
+      "bytes": 53892,
+      "sha256": "ebe93e38bfa95b17c9bb1ce517fe25185584b201168bdf46cf016c4929f368b1"
+    },
+    {
+      "path": "page_2/racer_body_region_map.png",
+      "bytes": 8338,
+      "sha256": "d1469b5eba188f7d59c839a6d7d17f8814a715be2d2f6ba8bd2c0954ae6aaf1f"
+    },
+    {
+      "path": "page_2/racer_body_shading.png",
+      "bytes": 18991,
+      "sha256": "4db90f549ccbf237536d54de0b5e74b44cc2bb9d2e021b4f593e0fc24828e878"
+    },
+    {
+      "path": "page_2/scene.json",
+      "bytes": 8197,
+      "sha256": "3965a98582bd5187b9ebfdf1d0a8a0dbe9db4632b1b4a85273fcf05d3deb9e6f"
+    },
+    {
+      "path": "page_2/tow_body_lineart.png",
+      "bytes": 50510,
+      "sha256": "c4ba5b6cfa6e61d849f7307fca665c455b29ede9105b2266261944daffe5f7d2"
+    },
+    {
+      "path": "page_2/tow_body_region_map.png",
+      "bytes": 8165,
+      "sha256": "5b9c7eb052023cfbadf1a3c7dc5a19da4961dab77b526275f16ed8148b6adc59"
+    },
+    {
+      "path": "page_2/tow_body_shading.png",
+      "bytes": 20769,
+      "sha256": "402cabc228a5bf25022a33b919ca0ca9725073b0e4a746e4a8b3034d1474c564"
+    }
+  ]
+}

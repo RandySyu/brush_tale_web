@@ -1,5 +1,6 @@
 {
   "books": [
-    "books/ocean_whale/book.json"
+    "books/ocean_whale/book.json",
+    "books/lightning_racer/book.json"
   ]
 }

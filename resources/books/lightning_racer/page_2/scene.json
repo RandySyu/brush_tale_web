@@ -1,0 +1,400 @@
+{
+  "pageIndex": 2,
+  "title": "終點線的歡呼！",
+  "durationMs": 12500,
+  "narrationText": "耶！衝過格子旗終點線啦！可愛的小拖車好朋友揮舞著吊鉤來迎接，大家一起開心慶祝勝利！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "陽光賽車場終點線背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "racer_body",
+      "name": "小賽車車身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "racer_body_lineart.png",
+      "regionMapAsset": "racer_body_region_map.png",
+      "shadingAsset": "racer_body_shading.png",
+      "pivot": [
+        389.8,
+        475.4
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": -35,
+          "y": 0,
+          "rotationDeg": 1.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 10,
+          "y": -34,
+          "rotationDeg": -4.5,
+          "scaleX": 0.98,
+          "scaleY": 1.04,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2080,
+          "x": 14,
+          "y": -30,
+          "rotationDeg": -4.0,
+          "scaleX": 0.98,
+          "scaleY": 1.04,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3600,
+          "x": 30,
+          "y": 4,
+          "rotationDeg": 2.0,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5600,
+          "x": 35,
+          "y": -32,
+          "rotationDeg": -4.2,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 5880,
+          "x": 35,
+          "y": -28,
+          "rotationDeg": -3.8,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7800,
+          "x": 20,
+          "y": 4,
+          "rotationDeg": 1.8,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9600,
+          "x": 30,
+          "y": -24,
+          "rotationDeg": -3.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 9880,
+          "x": 30,
+          "y": -22,
+          "rotationDeg": -3.2,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12500,
+          "x": 22,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "racer_body_blink_lineart.png"
+      }
+    },
+    {
+      "id": "tow_body",
+      "name": "小拖車好朋友",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "tow_body_lineart.png",
+      "regionMapAsset": "tow_body_region_map.png",
+      "shadingAsset": "tow_body_shading.png",
+      "pivot": [
+        895.8,
+        486.9
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 45,
+          "y": 0,
+          "rotationDeg": 2.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2200,
+          "x": 15,
+          "y": -20,
+          "rotationDeg": -3.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "x": -10,
+          "y": 4,
+          "rotationDeg": 3.5,
+          "scaleX": 1.03,
+          "scaleY": 0.97,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6800,
+          "x": -25,
+          "y": -22,
+          "rotationDeg": -4.0,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9200,
+          "x": -12,
+          "y": 2,
+          "rotationDeg": 3.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12500,
+          "x": -15,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 400,
+      "audioAsset": "../audio/sfx_whoosh.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 3200,
+      "audioAsset": "../audio/sfx_honk.wav",
+      "volume": 0.74
+    },
+    {
+      "timeMs": 6800,
+      "audioAsset": "../audio/sfx_fanfare.wav",
+      "volume": 0.8
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      },
+      {
+        "layerId": "background",
+        "regionId": 3
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 32
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 26
+      },
+      {
+        "layerId": "background",
+        "regionId": 14
+      }
+    ],
+    "bg_mesa": [
+      {
+        "layerId": "background",
+        "regionId": 6
+      },
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 10
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      },
+      {
+        "layerId": "background",
+        "regionId": 15
+      },
+      {
+        "layerId": "background",
+        "regionId": 21
+      }
+    ],
+    "bg_desert": [
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 5
+      }
+    ],
+    "bg_road": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "racer_paint": [
+      {
+        "layerId": "racer_body",
+        "regionId": 1
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 10
+      }
+    ],
+    "racer_bumper": [
+      {
+        "layerId": "racer_body",
+        "regionId": 4
+      }
+    ],
+    "racer_bolt": [
+      {
+        "layerId": "racer_body",
+        "regionId": 8
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 39
+      }
+    ],
+    "racer_star": [
+      {
+        "layerId": "racer_body",
+        "regionId": 41
+      }
+    ],
+    "racer_badge_ring": [
+      {
+        "layerId": "racer_body",
+        "regionId": 33
+      }
+    ],
+    "racer_spoiler": [
+      {
+        "layerId": "racer_body",
+        "regionId": 13
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 18
+      }
+    ],
+    "racer_headlights": [
+      {
+        "layerId": "racer_body",
+        "regionId": 11
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 23
+      }
+    ],
+    "racer_tires": [
+      {
+        "layerId": "racer_body",
+        "regionId": 6
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 9
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 7
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 17
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 38
+      }
+    ],
+    "racer_rims": [
+      {
+        "layerId": "racer_body",
+        "regionId": 42
+      },
+      {
+        "layerId": "racer_body",
+        "regionId": 50
+      }
+    ]
+  }
+}
