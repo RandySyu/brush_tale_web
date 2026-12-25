@@ -1,0 +1,26 @@
+{
+  "id": "sky_airplane",
+  "title": "小飛機的雲朵大冒險",
+  "subtitle": "替可愛小飛機上色，一起衝上藍天、穿越彩虹雲海遇見空中好朋友！",
+  "coverAsset": "cover.png",
+  "bgmAsset": "audio/bgm_sky.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "早安！陽光小機場",
+      "sceneManifest": "page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "飛越蓬鬆雲海",
+      "sceneManifest": "page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "彩虹雲端的熱氣球派對",
+      "sceneManifest": "page_2/scene.json"
+    }
+  ]
+}

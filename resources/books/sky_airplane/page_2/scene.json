@@ -1,0 +1,359 @@
+{
+  "pageIndex": 2,
+  "title": "彩虹雲端的熱氣球派對",
+  "durationMs": 14500,
+  "narrationText": "哇！天空出現了一道彎彎的大彩虹！熱氣球好朋友在雲端開心地搖搖晃晃打招呼，大家一起在天空舉辦快樂派對！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "彩虹雲端天空背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "plane_body",
+      "name": "小飛機機身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "plane_body_lineart.png",
+      "regionMapAsset": "plane_body_region_map.png",
+      "shadingAsset": "plane_body_shading.png",
+      "pivot": [
+        407.3,
+        396.2
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": -35,
+          "y": 14,
+          "rotationDeg": -3.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "x": 8,
+          "y": -32,
+          "rotationDeg": -5.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2280,
+          "x": 12,
+          "y": -30,
+          "rotationDeg": -5.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4400,
+          "x": 38,
+          "y": 10,
+          "rotationDeg": 4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6800,
+          "x": 22,
+          "y": -34,
+          "rotationDeg": -5.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 7080,
+          "x": 22,
+          "y": -30,
+          "rotationDeg": -4.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9500,
+          "x": 45,
+          "y": 8,
+          "rotationDeg": 3.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11600,
+          "x": 20,
+          "y": -26,
+          "rotationDeg": -4.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 11880,
+          "x": 20,
+          "y": -24,
+          "rotationDeg": -3.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14500,
+          "x": 18,
+          "y": -6,
+          "rotationDeg": -1.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "plane_body_blink_lineart.png"
+      }
+    },
+    {
+      "id": "balloon_body",
+      "name": "熱氣球好朋友",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "balloon_body_lineart.png",
+      "regionMapAsset": "balloon_body_region_map.png",
+      "shadingAsset": "balloon_body_shading.png",
+      "pivot": [
+        899.6,
+        384.1
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 10,
+          "rotationDeg": -2.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3200,
+          "x": -12,
+          "y": -28,
+          "rotationDeg": 3.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6600,
+          "x": 8,
+          "y": 6,
+          "rotationDeg": -4.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10000,
+          "x": -14,
+          "y": -26,
+          "rotationDeg": 3.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14500,
+          "x": 0,
+          "y": -4,
+          "rotationDeg": -1.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 450,
+      "audioAsset": "../audio/sfx_chime.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 3800,
+      "audioAsset": "../audio/sfx_fly_whoosh.wav",
+      "volume": 0.68
+    },
+    {
+      "timeMs": 7600,
+      "audioAsset": "../audio/sfx_fanfare.wav",
+      "volume": 0.8
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      },
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 3
+      },
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 10
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      },
+      {
+        "layerId": "background",
+        "regionId": 12
+      },
+      {
+        "layerId": "background",
+        "regionId": 13
+      }
+    ],
+    "plane_fuselage": [
+      {
+        "layerId": "plane_body",
+        "regionId": 1
+      }
+    ],
+    "plane_fuselage_lower": [
+      {
+        "layerId": "plane_body",
+        "regionId": 4
+      }
+    ],
+    "plane_wing": [
+      {
+        "layerId": "plane_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 8
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 10
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 26
+      }
+    ],
+    "plane_tail": [
+      {
+        "layerId": "plane_body",
+        "regionId": 14
+      }
+    ],
+    "plane_stripe": [
+      {
+        "layerId": "plane_body",
+        "regionId": 6
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 17
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 24
+      }
+    ],
+    "plane_star": [
+      {
+        "layerId": "plane_body",
+        "regionId": 30
+      }
+    ],
+    "plane_nose": [
+      {
+        "layerId": "plane_body",
+        "regionId": 3
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 7
+      }
+    ],
+    "plane_propeller": [
+      {
+        "layerId": "plane_body",
+        "regionId": 13
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 15
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 12
+      }
+    ],
+    "plane_cheek": [
+      {
+        "layerId": "plane_body",
+        "regionId": 18
+      }
+    ],
+    "plane_wheels": [
+      {
+        "layerId": "plane_body",
+        "regionId": 11
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 19
+      }
+    ],
+    "plane_window": [
+      {
+        "layerId": "plane_body",
+        "regionId": 16
+      }
+    ]
+  }
+}

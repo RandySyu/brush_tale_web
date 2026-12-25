@@ -1,0 +1,300 @@
+{
+  "pageIndex": 0,
+  "title": "早安！陽光小機場",
+  "durationMs": 12500,
+  "narrationText": "早安！小飛機在陽光綠草地機場轉動螺旋槳嗡嗡響，揮揮機翼暖好身，準備飛向藍天白雲大冒險囉！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "陽光綠草地小機場背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "plane_body",
+      "name": "小飛機機身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "plane_body_lineart.png",
+      "regionMapAsset": "plane_body_region_map.png",
+      "shadingAsset": "plane_body_shading.png",
+      "pivot": [
+        639.4,
+        487.7
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1300,
+          "x": 0,
+          "y": -14,
+          "rotationDeg": -2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 1580,
+          "x": 0,
+          "y": -14,
+          "rotationDeg": -2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2800,
+          "x": 8,
+          "y": 4,
+          "rotationDeg": 2.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4500,
+          "x": -8,
+          "y": -20,
+          "rotationDeg": -3.5,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6000,
+          "x": 12,
+          "y": -6,
+          "rotationDeg": -1.5,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 6280,
+          "x": 14,
+          "y": -7,
+          "rotationDeg": -1.5,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8200,
+          "x": 38,
+          "y": -42,
+          "rotationDeg": -6.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9800,
+          "x": 62,
+          "y": -56,
+          "rotationDeg": -7.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 10080,
+          "x": 65,
+          "y": -58,
+          "rotationDeg": -7.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12500,
+          "x": 92,
+          "y": -82,
+          "rotationDeg": -8.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "plane_body_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 450,
+      "audioAsset": "../audio/sfx_propeller.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 4600,
+      "audioAsset": "../audio/sfx_chime.wav",
+      "volume": 0.65
+    },
+    {
+      "timeMs": 8200,
+      "audioAsset": "../audio/sfx_fly_whoosh.wav",
+      "volume": 0.72
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 13
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 5
+      },
+      {
+        "layerId": "background",
+        "regionId": 6
+      },
+      {
+        "layerId": "background",
+        "regionId": 7
+      }
+    ],
+    "plane_fuselage": [
+      {
+        "layerId": "plane_body",
+        "regionId": 1
+      }
+    ],
+    "plane_fuselage_lower": [
+      {
+        "layerId": "plane_body",
+        "regionId": 4
+      }
+    ],
+    "plane_wing": [
+      {
+        "layerId": "plane_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 10
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 8
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 24
+      }
+    ],
+    "plane_tail": [
+      {
+        "layerId": "plane_body",
+        "regionId": 12
+      }
+    ],
+    "plane_stripe": [
+      {
+        "layerId": "plane_body",
+        "regionId": 6
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 16
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 22
+      }
+    ],
+    "plane_star": [
+      {
+        "layerId": "plane_body",
+        "regionId": 29
+      }
+    ],
+    "plane_nose": [
+      {
+        "layerId": "plane_body",
+        "regionId": 3
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 7
+      }
+    ],
+    "plane_propeller": [
+      {
+        "layerId": "plane_body",
+        "regionId": 13
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 15
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 11
+      }
+    ],
+    "plane_cheek": [
+      {
+        "layerId": "plane_body",
+        "regionId": 17
+      }
+    ],
+    "plane_wheels": [
+      {
+        "layerId": "plane_body",
+        "regionId": 9
+      },
+      {
+        "layerId": "plane_body",
+        "regionId": 18
+      }
+    ],
+    "plane_window": [
+      {
+        "layerId": "plane_body",
+        "regionId": 14
+      }
+    ]
+  }
+}
