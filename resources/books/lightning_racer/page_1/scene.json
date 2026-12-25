@@ -284,10 +284,6 @@
       {
         "layerId": "racer_body",
         "regionId": 2
-      },
-      {
-        "layerId": "racer_body",
-        "regionId": 10
       }
     ],
     "racer_bumper": [
@@ -296,46 +292,36 @@
         "regionId": 4
       }
     ],
-    "racer_bolt": [
-      {
-        "layerId": "racer_body",
-        "regionId": 8
-      },
-      {
-        "layerId": "racer_body",
-        "regionId": 37
-      }
-    ],
     "racer_star": [
       {
         "layerId": "racer_body",
-        "regionId": 39
+        "regionId": 36
       }
     ],
     "racer_badge_ring": [
       {
         "layerId": "racer_body",
-        "regionId": 31
+        "regionId": 29
       }
     ],
     "racer_spoiler": [
       {
         "layerId": "racer_body",
-        "regionId": 14
+        "regionId": 12
       },
       {
         "layerId": "racer_body",
-        "regionId": 18
+        "regionId": 17
       }
     ],
     "racer_headlights": [
       {
         "layerId": "racer_body",
-        "regionId": 11
+        "regionId": 9
       },
       {
         "layerId": "racer_body",
-        "regionId": 24
+        "regionId": 22
       }
     ],
     "racer_tires": [
@@ -345,7 +331,7 @@
       },
       {
         "layerId": "racer_body",
-        "regionId": 9
+        "regionId": 8
       },
       {
         "layerId": "racer_body",
@@ -353,21 +339,21 @@
       },
       {
         "layerId": "racer_body",
-        "regionId": 17
+        "regionId": 15
       },
       {
         "layerId": "racer_body",
-        "regionId": 36
+        "regionId": 34
       }
     ],
     "racer_rims": [
       {
         "layerId": "racer_body",
-        "regionId": 40
+        "regionId": 37
       },
       {
         "layerId": "racer_body",
-        "regionId": 48
+        "regionId": 45
       }
     ]
   }
