@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ocean_steamer",
+  "generatedAt": "2026-12-26T07:41:22.417012+00:00",
+  "fileCount": 40,
+  "totalBytes": 3640464,
+  "files": [
+    {
+      "path": "audio/bgm_steamer.wav",
+      "bytes": 423404,
+      "sha256": "a05a8453559ccc722b223c1004e72bb6067bf4ff2eb9397aaed498d5fbeca085"
+    },
+    {
+      "path": "audio/sfx_fanfare.wav",
+      "bytes": 83834,
+      "sha256": "2f970cb0ab9166784d90d49243c6fc0b50164d67a00fcdb2ece2dfa3ced4d5cd"
+    },
+    {
+      "path": "audio/sfx_foghorn.wav",
+      "bytes": 63988,
+      "sha256": "75595adfa19c70dc7a76bc487d234f84faea92a17fc0ab918bb439afa4c2656e"
+    },
+    {
+      "path": "audio/sfx_ship_bell.wav",
+      "bytes": 52964,
+      "sha256": "fdab324eab70d90ed85bdce9b5ae7d9a878149d091d666ca5e859655708921d2"
+    },
+    {
+      "path": "audio/sfx_wave_splash.wav",
+      "bytes": 52964,
+      "sha256": "481566fda8efb277cc15540a133c1943f67822bc87e767ca6c60536089fdb9ff"
+    },
+    {
+      "path": "book.json",
+      "bytes": 665,
+      "sha256": "e5a5453bbfae88b263d869d095e7504068ff01cccd9125129f5f2cc312402627"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 1659085,
+      "sha256": "54f149a66c181c5ec9f253fb044a509c70c5c49a9e25a1ee0600e93f89624102"
+    },
+    {
+      "path": "page_0/background_lineart.png",
+      "bytes": 144533,
+      "sha256": "2e0c73ea768e5f91ff32509af45ef674d8e7eb381bff6d2ca4109793acf27871"
+    },
+    {
+      "path": "page_0/background_region_map.png",
+      "bytes": 14988,
+      "sha256": "73557699a31c66e45a62cde7147a7c396bb9033903c9c866444aee7feea8c845"
+    },
+    {
+      "path": "page_0/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_0/blank_preview.png",
+      "bytes": 98302,
+      "sha256": "4d9781f042db315d920c2aec2a4e1a75c58f4afd3d503812e74212650b579066"
+    },
+    {
+      "path": "page_0/narration.mp3",
+      "bytes": 74736,
+      "sha256": "8f9919b1074d59a44e4df6404b393b855b53dd9bb88f95a3ee9df11139c7cdf6"
+    },
+    {
+      "path": "page_0/scene.json",
+      "bytes": 6083,
+      "sha256": "2acb94fde4bb53737fc42bdacfa9cd32ccf91a48a56b1d452d411ddab653f35d"
+    },
+    {
+      "path": "page_0/ship_body_blink_lineart.png",
+      "bytes": 34357,
+      "sha256": "0313ce6934c2b7bafb465e407f9b18e28e423f60c72a00660937ba137d463e73"
+    },
+    {
+      "path": "page_0/ship_body_lineart.png",
+      "bytes": 34870,
+      "sha256": "bee10f4630af19df5307e57047bcdffdac2cdd244a1648b2325a0611521fd9c7"
+    },
+    {
+      "path": "page_0/ship_body_region_map.png",
+      "bytes": 5736,
+      "sha256": "c7d1444236653dbcc20ac4fbe933b0ea1384ecc1eb5f6dc881c42c236c19c7a9"
+    },
+    {
+      "path": "page_0/ship_body_shading.png",
+      "bytes": 21375,
+      "sha256": "bc0cc2c99f4460ee8a078c50821a4ec4da9c9c5d425ef56079bc8aa049d061c1"
+    },
+    {
+      "path": "page_1/background_lineart.png",
+      "bytes": 66852,
+      "sha256": "19cefd0ad0025bb4bb3febde2e06a15aa3b8d3b44529103517ec1d1ee57f843e"
+    },
+    {
+      "path": "page_1/background_region_map.png",
+      "bytes": 10511,
+      "sha256": "e7398e46d311cdf296e8002201c53564216b7e8126b717c06d6b1038495aed09"
+    },
+    {
+      "path": "page_1/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_1/blank_preview.png",
+      "bytes": 63650,
+      "sha256": "388125c48c098d7a5b4ab1387ba89533315d43dce718445433839be0ae120e8e"
+    },
+    {
+      "path": "page_1/narration.mp3",
+      "bytes": 68832,
+      "sha256": "04e0508b39fa6692ff088fc8ac2337da6086db0b37b62ba69e89ec67777c6fd2"
+    },
+    {
+      "path": "page_1/scene.json",
+      "bytes": 5927,
+      "sha256": "63160eb975f4103a1de53a99a04d377d4486bc69419e35d9d79134af720d0283"
+    },
+    {
+      "path": "page_1/ship_body_blink_lineart.png",
+      "bytes": 37204,
+      "sha256": "b41473b67b9fce326902927fe33a3a9078573e4f462aa57754cd0762430d483e"
+    },
+    {
+      "path": "page_1/ship_body_lineart.png",
+      "bytes": 37856,
+      "sha256": "171aedda5fa16bb3093bbd1ca9e50cdfe3b4fc95c798f403519a29f343a0a233"
+    },
+    {
+      "path": "page_1/ship_body_region_map.png",
+      "bytes": 6200,
+      "sha256": "fa1a0738728f44f169d801e9896c146ac54ddd5ffde36ff60ddce643fe3a9458"
+    },
+    {
+      "path": "page_1/ship_body_shading.png",
+      "bytes": 23285,
+      "sha256": "a27235c570853d356bde75c3683e24c7cd409d6fdfcc5e64301364b92bc24548"
+    },
+    {
+      "path": "page_2/background_lineart.png",
+      "bytes": 143139,
+      "sha256": "7d885fecb2c11c3fa579cb91600e5f7d4df3e15060dc731e691b402f12cb7930"
+    },
+    {
+      "path": "page_2/background_region_map.png",
+      "bytes": 17624,
+      "sha256": "871d3f6835eb1ce538f00ff3f77c981a50230f487b232b185701ac456246df58"
+    },
+    {
+      "path": "page_2/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_2/blank_preview.png",
+      "bytes": 107428,
+      "sha256": "271d059463e0730a6733d52c534f3d6fab4ae11fd9b0d1b7706d3ee903fa402c"
+    },
+    {
+      "path": "page_2/narration.mp3",
+      "bytes": 74160,
+      "sha256": "d14aef972cf6f39d9cd38a48f46c2cc7ffbd44067eed95feca59ed8a0c997f33"
+    },
+    {
+      "path": "page_2/scene.json",
+      "bytes": 7421,
+      "sha256": "c5cbf75192526b7f3fab2f9d5bb0b5438a361073c287e3b1a32c8d246635c82a"
+    },
+    {
+      "path": "page_2/seagull_body_lineart.png",
+      "bytes": 23035,
+      "sha256": "e9831b67511fe44bf3873c55ba4ddc17fb22976c83a4ac396e245b506f72085c"
+    },
+    {
+      "path": "page_2/seagull_body_region_map.png",
+      "bytes": 3721,
+      "sha256": "6e9561a22731dad94558aa52ae6fae45fd3515076231ed369bb9b8f1665f3b9b"
+    },
+    {
+      "path": "page_2/seagull_body_shading.png",
+      "bytes": 16236,
+      "sha256": "c33c25fa738504ac88dbdb6540a807197cf8cb64aed0107c413e3cb1b39da39d"
+    },
+    {
+      "path": "page_2/ship_body_blink_lineart.png",
+      "bytes": 31013,
+      "sha256": "f21df9b288198517a44e6d32f0434dc5320cf018ec06f0d82b88260399605be3"
+    },
+    {
+      "path": "page_2/ship_body_lineart.png",
+      "bytes": 31498,
+      "sha256": "fe78fbddaeba8fae0319d9689d7d0b165e1e21ddca0a9cd1d0b1f88889c5ba56"
+    },
+    {
+      "path": "page_2/ship_body_region_map.png",
+      "bytes": 5501,
+      "sha256": "b48b28812d8f2d106cc1fe25d7c0916f9bfee73581c5784bd3fbba36f8131339"
+    },
+    {
+      "path": "page_2/ship_body_shading.png",
+      "bytes": 19375,
+      "sha256": "ac32b92b491af67beadca5308ff4019bf16339d18f81001bb9b52a61323865ef"
+    }
+  ]
+}

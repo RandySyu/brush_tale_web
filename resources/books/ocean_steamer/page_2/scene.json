@@ -1,0 +1,356 @@
+{
+  "pageIndex": 2,
+  "title": "彩虹燈塔與海鷗派對",
+  "durationMs": 14500,
+  "narrationText": "哇！前面出現了閃亮的燈塔和大彩虹！戴著水手帽的小海鷗飛來打招呼，大家一起在海灣開心地鳴笛慶祝！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "彩虹燈塔海灣背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "ship_body",
+      "name": "小輪船船身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "ship_body_lineart.png",
+      "regionMapAsset": "ship_body_region_map.png",
+      "shadingAsset": "ship_body_shading.png",
+      "pivot": [
+        621.2,
+        589.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": -18,
+          "y": 6,
+          "rotationDeg": -2.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2000,
+          "x": 4,
+          "y": -14,
+          "rotationDeg": 2.8,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2280,
+          "x": 6,
+          "y": -12,
+          "rotationDeg": 2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4800,
+          "x": 18,
+          "y": 4,
+          "rotationDeg": -2.2,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7200,
+          "x": 28,
+          "y": -18,
+          "rotationDeg": 3.0,
+          "scaleX": 0.99,
+          "scaleY": 1.04,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 7480,
+          "x": 28,
+          "y": -16,
+          "rotationDeg": 2.8,
+          "scaleX": 0.99,
+          "scaleY": 1.04,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10400,
+          "x": 16,
+          "y": 6,
+          "rotationDeg": -2.0,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12600,
+          "x": 22,
+          "y": -10,
+          "rotationDeg": 2.0,
+          "scaleX": 1.0,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 12880,
+          "x": 22,
+          "y": -8,
+          "rotationDeg": 1.8,
+          "scaleX": 1.0,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14500,
+          "x": 20,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "ship_body_blink_lineart.png"
+      }
+    },
+    {
+      "id": "seagull_body",
+      "name": "小海鷗好朋友",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "seagull_body_lineart.png",
+      "regionMapAsset": "seagull_body_region_map.png",
+      "shadingAsset": "seagull_body_shading.png",
+      "pivot": [
+        994.9,
+        268.9
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 18,
+          "y": -8,
+          "rotationDeg": -3.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3200,
+          "x": -22,
+          "y": -32,
+          "rotationDeg": 4.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6400,
+          "x": 10,
+          "y": 14,
+          "rotationDeg": -4.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9600,
+          "x": -26,
+          "y": -26,
+          "rotationDeg": 4.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12400,
+          "x": 6,
+          "y": 8,
+          "rotationDeg": -2.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14500,
+          "x": 0,
+          "y": -6,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0
+        }
+      ]
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 400,
+      "audioAsset": "../audio/sfx_ship_bell.wav",
+      "volume": 0.74
+    },
+    {
+      "timeMs": 4200,
+      "audioAsset": "../audio/sfx_foghorn.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 7800,
+      "audioAsset": "../audio/sfx_fanfare.wav",
+      "volume": 0.8
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      },
+      {
+        "layerId": "background",
+        "regionId": 3
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 15
+      },
+      {
+        "layerId": "background",
+        "regionId": 17
+      },
+      {
+        "layerId": "background",
+        "regionId": 24
+      }
+    ],
+    "bg_sea": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "ship_hull_upper": [
+      {
+        "layerId": "ship_body",
+        "regionId": 1
+      }
+    ],
+    "ship_hull_lower": [
+      {
+        "layerId": "ship_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 13
+      }
+    ],
+    "ship_hull_rim": [
+      {
+        "layerId": "ship_body",
+        "regionId": 6
+      }
+    ],
+    "ship_cabin": [
+      {
+        "layerId": "ship_body",
+        "regionId": 3
+      }
+    ],
+    "ship_roof": [
+      {
+        "layerId": "ship_body",
+        "regionId": 4
+      }
+    ],
+    "ship_window": [
+      {
+        "layerId": "ship_body",
+        "regionId": 5
+      }
+    ],
+    "ship_funnel_top": [
+      {
+        "layerId": "ship_body",
+        "regionId": 10
+      }
+    ],
+    "ship_funnel_mid": [
+      {
+        "layerId": "ship_body",
+        "regionId": 12
+      }
+    ],
+    "ship_funnel_base": [
+      {
+        "layerId": "ship_body",
+        "regionId": 8
+      }
+    ],
+    "ship_flag": [
+      {
+        "layerId": "ship_body",
+        "regionId": 11
+      }
+    ],
+    "ship_steam": [
+      {
+        "layerId": "ship_body",
+        "regionId": 7
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 9
+      }
+    ],
+    "ship_cheek": [
+      {
+        "layerId": "ship_body",
+        "regionId": 19
+      }
+    ],
+    "ship_porthole_glass": [
+      {
+        "layerId": "ship_body",
+        "regionId": 16
+      }
+    ],
+    "ship_porthole_ring": [
+      {
+        "layerId": "ship_body",
+        "regionId": 15
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 18
+      }
+    ]
+  }
+}

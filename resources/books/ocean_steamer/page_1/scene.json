@@ -1,0 +1,292 @@
+{
+  "pageIndex": 1,
+  "title": "乘風破浪！蔚藍大海",
+  "durationMs": 13000,
+  "narrationText": "嘩啦啦！小輪船勇敢地乘風破浪，在大海軟綿綿的波浪上一起一伏，白雲和小太陽都在天空為它拍拍手呢！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "開闊蔚藍大海背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "ship_body",
+      "name": "小輪船船身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "ship_body_lineart.png",
+      "regionMapAsset": "ship_body_region_map.png",
+      "shadingAsset": "ship_body_shading.png",
+      "pivot": [
+        648.4,
+        547.9
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": -35,
+          "y": 8,
+          "rotationDeg": -4.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": -10,
+          "y": -24,
+          "rotationDeg": 4.2,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2080,
+          "x": -6,
+          "y": -22,
+          "rotationDeg": 4.0,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4200,
+          "x": 18,
+          "y": 14,
+          "rotationDeg": -3.5,
+          "scaleX": 1.02,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6400,
+          "x": 40,
+          "y": -26,
+          "rotationDeg": 4.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8200,
+          "x": 22,
+          "y": 10,
+          "rotationDeg": -3.0,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 8480,
+          "x": 20,
+          "y": 8,
+          "rotationDeg": -2.8,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10800,
+          "x": 52,
+          "y": -20,
+          "rotationDeg": 3.5,
+          "scaleX": 1.0,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 13000,
+          "x": 70,
+          "y": -2,
+          "rotationDeg": 0.5,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "ship_body_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 350,
+      "audioAsset": "../audio/sfx_wave_splash.wav",
+      "volume": 0.78
+    },
+    {
+      "timeMs": 4200,
+      "audioAsset": "../audio/sfx_foghorn.wav",
+      "volume": 0.72
+    },
+    {
+      "timeMs": 8200,
+      "audioAsset": "../audio/sfx_wave_splash.wav",
+      "volume": 0.74
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 6
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 7
+      },
+      {
+        "layerId": "background",
+        "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 11
+      }
+    ],
+    "bg_sea": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      },
+      {
+        "layerId": "background",
+        "regionId": 3
+      },
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 5
+      }
+    ],
+    "ship_hull_upper": [
+      {
+        "layerId": "ship_body",
+        "regionId": 1
+      }
+    ],
+    "ship_hull_lower": [
+      {
+        "layerId": "ship_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 12
+      }
+    ],
+    "ship_hull_rim": [
+      {
+        "layerId": "ship_body",
+        "regionId": 7
+      }
+    ],
+    "ship_cabin": [
+      {
+        "layerId": "ship_body",
+        "regionId": 3
+      }
+    ],
+    "ship_roof": [
+      {
+        "layerId": "ship_body",
+        "regionId": 5
+      }
+    ],
+    "ship_window": [
+      {
+        "layerId": "ship_body",
+        "regionId": 6
+      }
+    ],
+    "ship_funnel_top": [
+      {
+        "layerId": "ship_body",
+        "regionId": 9
+      }
+    ],
+    "ship_funnel_mid": [
+      {
+        "layerId": "ship_body",
+        "regionId": 11
+      }
+    ],
+    "ship_funnel_base": [
+      {
+        "layerId": "ship_body",
+        "regionId": 8
+      }
+    ],
+    "ship_flag": [
+      {
+        "layerId": "ship_body",
+        "regionId": 10
+      }
+    ],
+    "ship_steam": [
+      {
+        "layerId": "ship_body",
+        "regionId": 4
+      }
+    ],
+    "ship_cheek": [
+      {
+        "layerId": "ship_body",
+        "regionId": 18
+      }
+    ],
+    "ship_porthole_glass": [
+      {
+        "layerId": "ship_body",
+        "regionId": 15
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 16
+      }
+    ],
+    "ship_porthole_ring": [
+      {
+        "layerId": "ship_body",
+        "regionId": 14
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 17
+      }
+    ]
+  }
+}

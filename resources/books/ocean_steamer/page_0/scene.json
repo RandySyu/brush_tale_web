@@ -1,0 +1,296 @@
+{
+  "pageIndex": 0,
+  "title": "早安！陽光小港口",
+  "durationMs": 14000,
+  "narrationText": "嗚——嗚！早安！可愛的小輪船在陽光小港口吹響響亮汽笛，輕輕晃著船身，準備開往蔚藍大海去冒險囉！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "陽光童話小港口背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "ship_body",
+      "name": "小輪船船身",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "ship_body_lineart.png",
+      "regionMapAsset": "ship_body_region_map.png",
+      "shadingAsset": "ship_body_shading.png",
+      "pivot": [
+        787.0,
+        563.3
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1400,
+          "x": 6,
+          "y": -12,
+          "rotationDeg": -2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 1680,
+          "x": 7,
+          "y": -12,
+          "rotationDeg": -2.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 3200,
+          "x": 14,
+          "y": 6,
+          "rotationDeg": 2.4,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5200,
+          "x": 0,
+          "y": -16,
+          "rotationDeg": -3.2,
+          "scaleX": 0.99,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7000,
+          "x": 12,
+          "y": 4,
+          "rotationDeg": 2.0,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 7280,
+          "x": 13,
+          "y": 3,
+          "rotationDeg": 2.0,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9600,
+          "x": 28,
+          "y": -18,
+          "rotationDeg": -3.5,
+          "scaleX": 1.0,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11400,
+          "x": 40,
+          "y": -4,
+          "rotationDeg": 1.5,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 11680,
+          "x": 42,
+          "y": -4,
+          "rotationDeg": 1.5,
+          "scaleX": 1.01,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14000,
+          "x": 58,
+          "y": -10,
+          "rotationDeg": -2.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "ship_body_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 350,
+      "audioAsset": "../audio/sfx_foghorn.wav",
+      "volume": 0.78
+    },
+    {
+      "timeMs": 3400,
+      "audioAsset": "../audio/sfx_wave_splash.wav",
+      "volume": 0.65
+    },
+    {
+      "timeMs": 7400,
+      "audioAsset": "../audio/sfx_ship_bell.wav",
+      "volume": 0.7
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 5
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 4
+      },
+      {
+        "layerId": "background",
+        "regionId": 8
+      },
+      {
+        "layerId": "background",
+        "regionId": 9
+      }
+    ],
+    "bg_sea": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "ship_hull_upper": [
+      {
+        "layerId": "ship_body",
+        "regionId": 1
+      }
+    ],
+    "ship_hull_lower": [
+      {
+        "layerId": "ship_body",
+        "regionId": 2
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 12
+      }
+    ],
+    "ship_hull_rim": [
+      {
+        "layerId": "ship_body",
+        "regionId": 7
+      }
+    ],
+    "ship_cabin": [
+      {
+        "layerId": "ship_body",
+        "regionId": 3
+      }
+    ],
+    "ship_roof": [
+      {
+        "layerId": "ship_body",
+        "regionId": 5
+      }
+    ],
+    "ship_window": [
+      {
+        "layerId": "ship_body",
+        "regionId": 6
+      }
+    ],
+    "ship_funnel_top": [
+      {
+        "layerId": "ship_body",
+        "regionId": 9
+      }
+    ],
+    "ship_funnel_mid": [
+      {
+        "layerId": "ship_body",
+        "regionId": 10
+      }
+    ],
+    "ship_funnel_base": [
+      {
+        "layerId": "ship_body",
+        "regionId": 8
+      }
+    ],
+    "ship_flag": [
+      {
+        "layerId": "ship_body",
+        "regionId": 11
+      }
+    ],
+    "ship_steam": [
+      {
+        "layerId": "ship_body",
+        "regionId": 4
+      }
+    ],
+    "ship_cheek": [
+      {
+        "layerId": "ship_body",
+        "regionId": 18
+      }
+    ],
+    "ship_porthole_glass": [
+      {
+        "layerId": "ship_body",
+        "regionId": 15
+      }
+    ],
+    "ship_porthole_ring": [
+      {
+        "layerId": "ship_body",
+        "regionId": 14
+      },
+      {
+        "layerId": "ship_body",
+        "regionId": 16
+      }
+    ]
+  }
+}

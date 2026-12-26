@@ -1,0 +1,26 @@
+{
+  "id": "ocean_steamer",
+  "title": "大海小輪船的航行冒險",
+  "subtitle": "替可愛小輪船上色，一起鳴笛啟航、乘風破浪前往彩虹燈塔海灣！",
+  "coverAsset": "cover.png",
+  "bgmAsset": "audio/bgm_steamer.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "早安！陽光小港口",
+      "sceneManifest": "page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "乘風破浪！蔚藍大海",
+      "sceneManifest": "page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "彩虹燈塔與海鷗派對",
+      "sceneManifest": "page_2/scene.json"
+    }
+  ]
+}
