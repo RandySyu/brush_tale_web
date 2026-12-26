@@ -1,0 +1,26 @@
+{
+  "id": "japan_miyajima",
+  "title": "我們去日本宮島玩！",
+  "subtitle": "幫爸爸、媽媽和小寶貝上色，一起搭船看海上大鳥居、遇見宮島可愛小鹿！",
+  "coverAsset": "cover.png",
+  "bgmAsset": "audio/bgm_miyajima.wav",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "pages": [
+    {
+      "index": 0,
+      "title": "搭船出發去宮島！",
+      "sceneManifest": "page_0/scene.json"
+    },
+    {
+      "index": 1,
+      "title": "海上大鳥居全家福",
+      "sceneManifest": "page_1/scene.json"
+    },
+    {
+      "index": 2,
+      "title": "宮島小鹿與點心時光",
+      "sceneManifest": "page_2/scene.json"
+    }
+  ]
+}

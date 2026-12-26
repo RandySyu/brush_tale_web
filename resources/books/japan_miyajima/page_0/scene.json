@@ -1,0 +1,527 @@
+{
+  "pageIndex": 0,
+  "title": "搭船出發去宮島！",
+  "durationMs": 14800,
+  "narrationText": "出發去日本玩囉！爸爸、媽媽和小寶貝搭上大渡輪，吹著涼涼的海風，遠遠看見海上的紅色大鳥居，大家都興奮地揮揮手！",
+  "narrationAudio": "narration.mp3",
+  "blankPreviewAsset": "blank_preview.png",
+  "transition": "fade",
+  "layers": [
+    {
+      "id": "background",
+      "name": "宮島渡輪甲板背景",
+      "parentId": null,
+      "zIndex": 0,
+      "lineartAsset": "background_lineart.png",
+      "regionMapAsset": "background_region_map.png",
+      "shadingAsset": "background_shading.png",
+      "pivot": [
+        640.0,
+        360.0
+      ],
+      "keyframes": []
+    },
+    {
+      "id": "papa_full",
+      "name": "爸爸",
+      "parentId": null,
+      "zIndex": 10,
+      "lineartAsset": "papa_full_lineart.png",
+      "regionMapAsset": "papa_full_region_map.png",
+      "shadingAsset": "papa_full_shading.png",
+      "pivot": [
+        451.7,
+        667.9
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1800,
+          "x": 0,
+          "y": -6,
+          "rotationDeg": -1.8,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2080,
+          "x": 0,
+          "y": -6,
+          "rotationDeg": -1.8,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4200,
+          "x": 4,
+          "y": 0,
+          "rotationDeg": 1.8,
+          "scaleX": 1.0,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 6400,
+          "x": -3,
+          "y": -8,
+          "rotationDeg": -1.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 6680,
+          "x": -3,
+          "y": -8,
+          "rotationDeg": -1.5,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 9200,
+          "x": 5,
+          "y": 0,
+          "rotationDeg": 2.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 11500,
+          "x": 0,
+          "y": -5,
+          "rotationDeg": -1.2,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 11780,
+          "x": 0,
+          "y": -5,
+          "rotationDeg": -1.2,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14800,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "papa_full_blink_lineart.png"
+      }
+    },
+    {
+      "id": "mama_full",
+      "name": "媽媽",
+      "parentId": null,
+      "zIndex": 12,
+      "lineartAsset": "mama_full_lineart.png",
+      "regionMapAsset": "mama_full_region_map.png",
+      "shadingAsset": "mama_full_shading.png",
+      "pivot": [
+        772.7,
+        674.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 2600,
+          "x": -3,
+          "y": -5,
+          "rotationDeg": 1.8,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2880,
+          "x": -3,
+          "y": -5,
+          "rotationDeg": 1.8,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 5200,
+          "x": 3,
+          "y": 0,
+          "rotationDeg": -1.8,
+          "scaleX": 1.0,
+          "scaleY": 0.99,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 7600,
+          "x": 0,
+          "y": -7,
+          "rotationDeg": 2.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 7880,
+          "x": 0,
+          "y": -7,
+          "rotationDeg": 2.0,
+          "scaleX": 0.99,
+          "scaleY": 1.02,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10600,
+          "x": -4,
+          "y": 0,
+          "rotationDeg": -1.6,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 12600,
+          "x": 0,
+          "y": -4,
+          "rotationDeg": 1.2,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 12880,
+          "x": 0,
+          "y": -4,
+          "rotationDeg": 1.2,
+          "scaleX": 1.0,
+          "scaleY": 1.01,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14800,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "mama_full_blink_lineart.png"
+      }
+    },
+    {
+      "id": "boy_full",
+      "name": "小寶貝",
+      "parentId": null,
+      "zIndex": 20,
+      "lineartAsset": "boy_full_lineart.png",
+      "regionMapAsset": "boy_full_region_map.png",
+      "shadingAsset": "boy_full_shading.png",
+      "pivot": [
+        598.3,
+        698.8
+      ],
+      "keyframes": [
+        {
+          "timeMs": 0,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 1500,
+          "x": 4,
+          "y": -14,
+          "rotationDeg": 2.5,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 2200,
+          "x": 4,
+          "y": 0,
+          "rotationDeg": 1.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 2480,
+          "x": 4,
+          "y": 0,
+          "rotationDeg": 1.5,
+          "scaleX": 1.02,
+          "scaleY": 0.98,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 4600,
+          "x": -4,
+          "y": -18,
+          "rotationDeg": -2.5,
+          "scaleX": 0.97,
+          "scaleY": 1.04,
+          "state": "default",
+          "easing": "easeOut"
+        },
+        {
+          "timeMs": 5500,
+          "x": -2,
+          "y": 0,
+          "rotationDeg": -1.2,
+          "scaleX": 1.02,
+          "scaleY": 0.97,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 8000,
+          "x": 6,
+          "y": -12,
+          "rotationDeg": 3.0,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 8500,
+          "x": 6,
+          "y": -12,
+          "rotationDeg": 3.0,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 10800,
+          "x": 0,
+          "y": -16,
+          "rotationDeg": -2.2,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "blink",
+          "easing": "linear"
+        },
+        {
+          "timeMs": 11200,
+          "x": 0,
+          "y": -16,
+          "rotationDeg": -2.2,
+          "scaleX": 0.98,
+          "scaleY": 1.03,
+          "state": "default",
+          "easing": "easeInOut"
+        },
+        {
+          "timeMs": 14800,
+          "x": 0,
+          "y": 0,
+          "rotationDeg": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "state": "default"
+        }
+      ],
+      "stateLineartAssets": {
+        "blink": "boy_full_blink_lineart.png"
+      }
+    }
+  ],
+  "linkedFillGroups": [],
+  "sfxCues": [
+    {
+      "timeMs": 350,
+      "audioAsset": "../audio/sfx_ferry_horn.wav",
+      "volume": 0.6
+    },
+    {
+      "timeMs": 4200,
+      "audioAsset": "../audio/sfx_waves_birds.wav",
+      "volume": 0.5
+    }
+  ],
+  "regionSemantics": {
+    "bg_sky": [
+      {
+        "layerId": "background",
+        "regionId": 1
+      }
+    ],
+    "bg_sun": [
+      {
+        "layerId": "background",
+        "regionId": 22
+      }
+    ],
+    "bg_clouds": [
+      {
+        "layerId": "background",
+        "regionId": 21
+      },
+      {
+        "layerId": "background",
+        "regionId": 45
+      },
+      {
+        "layerId": "background",
+        "regionId": 18
+      }
+    ],
+    "bg_sea": [
+      {
+        "layerId": "background",
+        "regionId": 2
+      }
+    ],
+    "bg_mountain": [
+      {
+        "layerId": "background",
+        "regionId": 5
+      },
+      {
+        "layerId": "background",
+        "regionId": 6
+      }
+    ],
+    "papa_hair": [
+      {
+        "layerId": "papa_full",
+        "regionId": 5
+      }
+    ],
+    "papa_skin": [
+      {
+        "layerId": "papa_full",
+        "regionId": 6
+      }
+    ],
+    "papa_jacket": [
+      {
+        "layerId": "papa_full",
+        "regionId": 4
+      },
+      {
+        "layerId": "papa_full",
+        "regionId": 7
+      }
+    ],
+    "papa_pants": [
+      {
+        "layerId": "papa_full",
+        "regionId": 1
+      },
+      {
+        "layerId": "papa_full",
+        "regionId": 2
+      }
+    ],
+    "mama_hair": [
+      {
+        "layerId": "mama_full",
+        "regionId": 2
+      }
+    ],
+    "mama_skin": [
+      {
+        "layerId": "mama_full",
+        "regionId": 4
+      }
+    ],
+    "mama_dress": [
+      {
+        "layerId": "mama_full",
+        "regionId": 1
+      }
+    ],
+    "mama_bag": [
+      {
+        "layerId": "mama_full",
+        "regionId": 6
+      }
+    ],
+    "boy_hair": [
+      {
+        "layerId": "boy_full",
+        "regionId": 2
+      }
+    ],
+    "boy_skin": [
+      {
+        "layerId": "boy_full",
+        "regionId": 3
+      }
+    ],
+    "boy_hoodie": [
+      {
+        "layerId": "boy_full",
+        "regionId": 1
+      },
+      {
+        "layerId": "boy_full",
+        "regionId": 5
+      }
+    ],
+    "boy_pants": [
+      {
+        "layerId": "boy_full",
+        "regionId": 4
+      }
+    ]
+  }
+}

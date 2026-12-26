@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "bookId": "japan_miyajima",
+  "generatedAt": "2026-12-26T14:16:26.777920+00:00",
+  "fileCount": 65,
+  "totalBytes": 4859365,
+  "files": [
+    {
+      "path": "audio/bgm_miyajima.wav",
+      "bytes": 705644,
+      "sha256": "81765b0e92cbee8549ff95edfbe6a270c2a7c7ed77d6e72ee0e13e54dd566787"
+    },
+    {
+      "path": "audio/sfx_ferry_horn.wav",
+      "bytes": 72808,
+      "sha256": "e9701069a73096e992e7d9cb34a69f75267cd6a44b2a8e8184ac3c2d15804ac2"
+    },
+    {
+      "path": "audio/sfx_happy_bells.wav",
+      "bytes": 66194,
+      "sha256": "faeabd3b2a05aa6cc40c9336f4bde03ad80506af39ea93f221fa6e4457e3fb18"
+    },
+    {
+      "path": "audio/sfx_shutter_chime.wav",
+      "bytes": 50758,
+      "sha256": "16978aca7602d1dc371233bd1bda53e2cad341ef0f4aaeb7a340581a163cc72d"
+    },
+    {
+      "path": "audio/sfx_waves_birds.wav",
+      "bytes": 88244,
+      "sha256": "4c6c095a9e787be9c5cb869ec7294358368ebfc4f76943a0689060791ef252c9"
+    },
+    {
+      "path": "book.json",
+      "bytes": 673,
+      "sha256": "9574e38eed12ec2b6938aba8a1fed72f7031c7478967747e9754a5d5ffa74b5f"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 1665416,
+      "sha256": "e31de5e41d04c2060789a2421be8828ccf2d9fabd0ab9cbdfbbfd67b64e3a0d6"
+    },
+    {
+      "path": "page_0/background_lineart.png",
+      "bytes": 126843,
+      "sha256": "ac26ceca464e1c17b51b4daf425280e8555cf8b7d5702189b5c8bc4511f8f0b9"
+    },
+    {
+      "path": "page_0/background_region_map.png",
+      "bytes": 15779,
+      "sha256": "c43bdb7a4dc8638a5b90f19373d353755c309f1db39a1de1da7eaea6f5ebd11b"
+    },
+    {
+      "path": "page_0/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_0/blank_preview.png",
+      "bytes": 107675,
+      "sha256": "0786d1fad7109694dbaa03bcdb7e9236e291ff59846b5dcf2fd3a9a2a86bc3b1"
+    },
+    {
+      "path": "page_0/boy_full_blink_lineart.png",
+      "bytes": 28183,
+      "sha256": "dbc674400646a51bbec61f6153a2f37298df4fe7765ecf83b4ed8994a4837fab"
+    },
+    {
+      "path": "page_0/boy_full_lineart.png",
+      "bytes": 28489,
+      "sha256": "d2debd30ef6c1c5a36e4679004d8181b2d997db63bc38f62adc2f282427375c4"
+    },
+    {
+      "path": "page_0/boy_full_region_map.png",
+      "bytes": 4640,
+      "sha256": "170ed6fbb6abe5a5c7ed07760d43ad32622f64d851a593d65a8f53efde6310d9"
+    },
+    {
+      "path": "page_0/boy_full_shading.png",
+      "bytes": 17602,
+      "sha256": "08285f5f7d3f002537c9b3797a0a65b2db147ef746868031f5b7148aafb9124a"
+    },
+    {
+      "path": "page_0/mama_full_blink_lineart.png",
+      "bytes": 44114,
+      "sha256": "50f2daf558bd597c112155f697cdcd327d21c9d25890cc24b229a7cb14b5cf3d"
+    },
+    {
+      "path": "page_0/mama_full_lineart.png",
+      "bytes": 44269,
+      "sha256": "9c4e4eb97d2b99e6e1cefdf13dc805b60dcad46358f10ee27815fc4b69d92585"
+    },
+    {
+      "path": "page_0/mama_full_region_map.png",
+      "bytes": 7445,
+      "sha256": "5df93177d2f85cc9c0dac76b201432508427537dce3948e74fb1de59499ef2b8"
+    },
+    {
+      "path": "page_0/mama_full_shading.png",
+      "bytes": 18618,
+      "sha256": "1684acc906bdd2bca058e0e283f69a85e5b1c3552beeac5d9ef2eaf013352797"
+    },
+    {
+      "path": "page_0/narration.mp3",
+      "bytes": 79776,
+      "sha256": "6a7dc216f74f28fdda7d5b4d7aa24604012e6530f7205a1d0da560b6428721b6"
+    },
+    {
+      "path": "page_0/papa_full_blink_lineart.png",
+      "bytes": 40657,
+      "sha256": "b1377253a288a9155794fa96e3e836f0e4eb290cb523ee0d220c0734fb148ee7"
+    },
+    {
+      "path": "page_0/papa_full_lineart.png",
+      "bytes": 40771,
+      "sha256": "ccd4e9f7c2ef88f5ad1105fcfd8283f872f438166316e9146ebab5f480ad3ee4"
+    },
+    {
+      "path": "page_0/papa_full_region_map.png",
+      "bytes": 6888,
+      "sha256": "a11c5265b07cded697e47a74bfc64b4baadebe5c16b3858be8f34d2073bb96a9"
+    },
+    {
+      "path": "page_0/papa_full_shading.png",
+      "bytes": 19805,
+      "sha256": "2d8b7f68460f0142b5f99b0816c641b26ce3f2ef140a5d48cd60b00436c65051"
+    },
+    {
+      "path": "page_0/scene.json",
+      "bytes": 11252,
+      "sha256": "05b3772aa3b1e25f424fe913456ba0171d56a95dfdeb306539b362d88f0a7997"
+    },
+    {
+      "path": "page_1/background_lineart.png",
+      "bytes": 115276,
+      "sha256": "f6f17d9b2feaf60d8f9333f9e701b8bded860c73ebef2a2cc923b4bd0ca4a75b"
+    },
+    {
+      "path": "page_1/background_region_map.png",
+      "bytes": 14137,
+      "sha256": "e000998cba41905d861ebff7f74253947a6b5abad0ee94b2234ad22a3f4f3a9e"
+    },
+    {
+      "path": "page_1/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_1/blank_preview.png",
+      "bytes": 99038,
+      "sha256": "9dbc4c0a241c35b709ed40a30fdbd59c769b7e5a214085cc2f53c03c1c4bab64"
+    },
+    {
+      "path": "page_1/boy_full_blink_lineart.png",
+      "bytes": 26775,
+      "sha256": "7327c7e80d3ffa4a6b952e26e8faba0255a340d7cf091263bc5f2047fe2ae03c"
+    },
+    {
+      "path": "page_1/boy_full_lineart.png",
+      "bytes": 27154,
+      "sha256": "61ec020970daa64c6636fab2a8b3b63673c78ab38b6475d66b74ce71311adacb"
+    },
+    {
+      "path": "page_1/boy_full_region_map.png",
+      "bytes": 4336,
+      "sha256": "7cd0d296b8d8864821361396bb83552397136f97e8fb2cf342fedca2ba45086c"
+    },
+    {
+      "path": "page_1/boy_full_shading.png",
+      "bytes": 14216,
+      "sha256": "9a45f64e3085e93783a759c203600d8e29d502bc8deab66a0fd90aa12e13c64b"
+    },
+    {
+      "path": "page_1/mama_full_blink_lineart.png",
+      "bytes": 43878,
+      "sha256": "7fd62602e6a268eaa4b69dcf86266766908202144e5a66280c112fcb0acd6f4f"
+    },
+    {
+      "path": "page_1/mama_full_lineart.png",
+      "bytes": 43991,
+      "sha256": "74f86e0175b0f779f64060fce5fac1071454c74a42d777c46f79c54e19a31142"
+    },
+    {
+      "path": "page_1/mama_full_region_map.png",
+      "bytes": 7370,
+      "sha256": "0bd9359ee30ee370d7a529bd1f190ae0893f44b345282a1b354fc7496cccd9f8"
+    },
+    {
+      "path": "page_1/mama_full_shading.png",
+      "bytes": 16357,
+      "sha256": "4cce58592c585c3d216fd9ba4f5251ee905e21afca4f70af3082428f589b0df1"
+    },
+    {
+      "path": "page_1/narration.mp3",
+      "bytes": 80352,
+      "sha256": "814d9049f78fc47252ae3aa0e3e8eaa0480e92d0395597982635177bc3ca20d3"
+    },
+    {
+      "path": "page_1/papa_full_blink_lineart.png",
+      "bytes": 38133,
+      "sha256": "44f21523772f6b1748d27ab279bdcd87b0e0cd337cda0ceb63cecea56dfd8e7c"
+    },
+    {
+      "path": "page_1/papa_full_lineart.png",
+      "bytes": 38250,
+      "sha256": "1207cb58650985f81680a1cb69c7ec1225db23a6d335d32280bcc418f33910e4"
+    },
+    {
+      "path": "page_1/papa_full_region_map.png",
+      "bytes": 6545,
+      "sha256": "9dda6a35b7b0c219ad80c5766aaf0f6fc4dfd2d425367db0d101297b6e294233"
+    },
+    {
+      "path": "page_1/papa_full_shading.png",
+      "bytes": 17848,
+      "sha256": "f2dd27d5c98d92c6c744e7ebcb7cfe047f322a1c8d1a4a72c1c5a58f750bc739"
+    },
+    {
+      "path": "page_1/scene.json",
+      "bytes": 9908,
+      "sha256": "1fbdf7f47d5e651b461a98f63774e8aebb24121a4ea515c4252099f6f458ed5b"
+    },
+    {
+      "path": "page_2/background_lineart.png",
+      "bytes": 239662,
+      "sha256": "cc15cfd99f4c49b64c0051dd768ca076b2fd2481fd82aa02ab174a5c28e3549d"
+    },
+    {
+      "path": "page_2/background_region_map.png",
+      "bytes": 29000,
+      "sha256": "16fa2b726117a5fb256721c8a8b5a791660bee29772c6bd81ab51e3df9a3cd90"
+    },
+    {
+      "path": "page_2/background_shading.png",
+      "bytes": 22704,
+      "sha256": "9e7ba52453e7c8e76de122cfdc119a2dbaea08c518d7aca085d62d79fedd5afa"
+    },
+    {
+      "path": "page_2/blank_preview.png",
+      "bytes": 166035,
+      "sha256": "83e29b30863d7c687c0fba1f8411d3b1f343ad9d22f6ec728bd0320bf9058d64"
+    },
+    {
+      "path": "page_2/boy_full_blink_lineart.png",
+      "bytes": 28417,
+      "sha256": "1ea33057a5b263ad5ffc6c9b43c08cf2c55c63bf34837ae32dd84497f0054755"
+    },
+    {
+      "path": "page_2/boy_full_lineart.png",
+      "bytes": 28733,
+      "sha256": "ae5acbf361940ce2ce5b6640a5a01d3badfc33009d435f7f865d107eae4ed3ab"
+    },
+    {
+      "path": "page_2/boy_full_region_map.png",
+      "bytes": 4622,
+      "sha256": "173224a2b9c09bb37ebe0e58ebcf5a168a0ffd05f4b6c27668af26869693ee27"
+    },
+    {
+      "path": "page_2/boy_full_shading.png",
+      "bytes": 17295,
+      "sha256": "248f708c72fa1fab24876662cf4eb970bb6195082cbde86a9e0a6d8419c03a06"
+    },
+    {
+      "path": "page_2/deer_full_blink_lineart.png",
+      "bytes": 26608,
+      "sha256": "0f53f5d878bfe9c0b99b9bc05fec4051d5370dbca53fc82e626a6617ea3cd207"
+    },
+    {
+      "path": "page_2/deer_full_lineart.png",
+      "bytes": 26722,
+      "sha256": "1a09f45acccf40b858725880be5ec72c201910c49af9c1b7e581fe9d57e70f1c"
+    },
+    {
+      "path": "page_2/deer_full_region_map.png",
+      "bytes": 4462,
+      "sha256": "a6bf8f1c3c753f14058b6f1384322f6a5fdfe1989b383440861030d2d6c353c3"
+    },
+    {
+      "path": "page_2/deer_full_shading.png",
+      "bytes": 19206,
+      "sha256": "d9aff9f838d7b9853210d4b0d473292a6495211dbb82a4e78dbb30662945fd08"
+    },
+    {
+      "path": "page_2/mama_full_blink_lineart.png",
+      "bytes": 41078,
+      "sha256": "2d8257f4d57d304ecc321b39795f3090c25acd6d02b36b972a31ce748a2b1bee"
+    },
+    {
+      "path": "page_2/mama_full_lineart.png",
+      "bytes": 41451,
+      "sha256": "cfb188ce50f6e6ec65e0ae1c1888c1bbdd616c74121ce20717b49ec1599072dc"
+    },
+    {
+      "path": "page_2/mama_full_region_map.png",
+      "bytes": 7283,
+      "sha256": "011f2a9f69993ee7b561491e7b505b51192cd4aeadcf866ba70c997edb108fe1"
+    },
+    {
+      "path": "page_2/mama_full_shading.png",
+      "bytes": 17133,
+      "sha256": "c259aec55ee08fc368c7e40d334f7420098350eb62e36be811006891c6cac4e9"
+    },
+    {
+      "path": "page_2/narration.mp3",
+      "bytes": 82224,
+      "sha256": "135e758ca199bb2c2d4df3fa57fe71d01453ab7c5ca1e5ca2bd5999c2d9839d2"
+    },
+    {
+      "path": "page_2/papa_full_blink_lineart.png",
+      "bytes": 38561,
+      "sha256": "2d3c09704b9ce132faa382a5195712b08ffde420097ddd4ace87c4271e1720c7"
+    },
+    {
+      "path": "page_2/papa_full_lineart.png",
+      "bytes": 38731,
+      "sha256": "f29c030278ab5dfaff771d5c094e34509167c3be091ff6ec7e867bef26ce3e2c"
+    },
+    {
+      "path": "page_2/papa_full_region_map.png",
+      "bytes": 6703,
+      "sha256": "ab7c5c2a8b99981ddaa5254c6ca94a3098fdce3b8ca18499e1734336bcf7ded7"
+    },
+    {
+      "path": "page_2/papa_full_shading.png",
+      "bytes": 19799,
+      "sha256": "199a2bee56a5cdc132a6202b1fdb0857494797ab1ee627bcbbfce9fdcdb5c3e7"
+    },
+    {
+      "path": "page_2/scene.json",
+      "bytes": 11421,
+      "sha256": "fbb392865f0401961866f08992f5d409c17dd16432cbb88997037db554c98fe8"
+    }
+  ]
+}
